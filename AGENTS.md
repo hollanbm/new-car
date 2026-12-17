@@ -40,6 +40,7 @@ When updating the rankings, sort the table by highest score first
 - When new evidence arrives, update affected points, total, verdict and linked report. Record the dated change, remove the star once all tasks are resolved and re-sort.
 - Include year in Model, mileage and verdict in Description, and a short direct Markdown link in Listing. Use whole dollars with commas, numeric scores and `—` for unknowns. Escape literal pipes.
 - In every section, link the one-line Description to the full investigation using `[mileage · verdict · strongest point or concern](investigations/<VIN>.md)`. Keep Listing linked directly to the seller.
+- Copy the investigation’s opening offer into the table even for Pass or starred rows. Explain conditional offers below the table. Use `—` only when no defensible offer exists and explain why in the report.
 - On refresh, check the live listing and update price, mileage, availability, payment, offer, evidence and score together. Re-sort affected tables. A blocked page alone does not prove a sale.
 - Store one current investigation per uppercase VIN in `investigations/<VIN>.md`. Include the vehicle and VIN in the heading and link back to the model file. Update this file in place across relistings and status changes. Append dated changes only for material differences (old → new price, score, status or findings). Preserve user notes and unrelated rows.
 - Report additions, changes, removals from active rankings and the current leader. Never claim untouched listings were refreshed.

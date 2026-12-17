@@ -8,6 +8,8 @@ links, column counts and sort order including tie breakers. Compare changed
 rows with their investigations and flag missing evidence or lost history.
 Require final scores on every row, no pending section, and a star plus a
 brief action in Description for outstanding work. Ignore stars when sorting.
+Check that Opening Offer matches the report even for a Pass. Flag unexplained
+blanks and conditional offers missing a table note.
 Recalculate payments and category totals. Check eligibility, exceptions,
 verdict, budget and price basis. Report discrepancies by file and vehicle,
 suggest corrections and identify checks you could not complete.
