@@ -18,6 +18,37 @@ Store the rankings in a markdown file, named `<model>.md`
 
 When updating the rankings, sort the table by highest score first
 
+### Maintaining the inventory
+
+- On each search, record every vehicle individually evaluated, including passes. Reuse the model file across years and trims (e.g. `GV60.md`, `Palisade.md`).
+- Start an empty file with the table above under `## Rankings`. Omit blank example rows. Keep the same columns and order.
+- Search all model files for the uppercase VIN before adding a row. Update the existing vehicle in place, even if the seller or URL changes. Keep alternate links in its notes.
+- Without a VIN, use the canonical listing URL under `## Pending`. Merge when identified. Never deduplicate by year, trim and color alone.
+- Keep one row per vehicle across sections. Use the same table header for each nonempty section.
+  - `## Rankings` — active, eligible vehicles. Sort by descending numeric score, then lower out-the-door cost, lower mileage and VIN. Put unknown costs last on cost ties.
+  - `## Pending` — unresolved requirements, pricing, availability or scoring evidence. Show `—` for an unknown score.
+  - `## Archive` — sold, withdrawn, rejected or passed over. Retain the date, reason and any previous score in notes. Reassess relisted vehicles.
+- Include year in Model, mileage and verdict in Description, and a short direct Markdown link in Listing. Use whole dollars with commas, numeric scores and `—` for unknowns. Escape literal pipes.
+- Keep Description to one line with the strongest selling point or concern. Link it to a stable heading under `## Notes` keyed by VIN or listing ID.
+- On refresh, check the live listing and update price, mileage, availability, payment, offer, evidence and score together. Re-sort affected tables. A blocked page alone does not prove a sale.
+- Keep one current note per vehicle. Append dated changes only for material differences (old → new price, score, status or findings). Preserve user notes and unrelated rows.
+- Report additions, changes, removals from active rankings and the current leader. Never claim untouched listings were refreshed.
+
+### Search scope
+
+- Search nationwide. Apply the Requirements below by default. Only apply exceptions explicitly requested for that search. Record exceptions in the vehicle note.
+- Target $50,000 or less with a $60,000 purchase ceiling. Apply any tighter search limit before scoring. Keep asking price and out-the-door cost separate.
+- For newer vehicles, require native wireless Apple CarPlay. Verify any required software update on the actual vehicle. For older vehicles, verify at least wired CarPlay.
+- Use these search profiles when relevant. A target model or trim alone never proves eligibility.
+
+| Search | Target |
+|---|---|
+| Palisade Hybrid | 2026+ Calligraphy AWD or Black Ink |
+| Palisade | 2024–2025 Calligraphy Night Edition AWD under $38,000 |
+| Replacement Palisade | 2021 Limited or Calligraphy AWD around $24,000–$25,000. Use ≤75,000 miles only when requested for this search |
+| Used EV | Under $38,000, 2024+ GV60 Advanced or Performance, Electrified GV70 Prestige, or well-equipped LYRIQ Luxury or Sport |
+| BMW M3 | 2022+ six-speed manual with HUD. Flag any AWD or remote-start conflict for explicit exception |
+
 
 ### Requirements
 
@@ -40,9 +71,47 @@ When updating the rankings, sort the table by highest score first
 5. Digital rearview mirror
 6. Mileage < 30000
 
+Prefer black over white. Consider silver when allowed. Favor one owner, manufacturer CPO, heated and ventilated seats, premium audio, adaptive cruise and highway assistance.
+
+### Eligibility and research
+
+1. Match the VIN across the listing, dealer page, factory sticker or build sheet, photos and history reports. Prefer VIN-specific factory evidence for equipment. Flag conflicting claims.
+2. Record each requirement as met, failed or unknown. A confirmed failure means Pass. Missing proof means Investigate. Preferences cannot offset a failed requirement.
+3. Reject branded titles, manufacturer buybacks, salvage, rebuilt or flood vehicles, structural damage, major collisions and odometer discrepancies. Assess lesser damage by severity and repair evidence.
+4. Check ownership, personal versus fleet or rental use, service intervals, mileage progression, corrosion exposure, auction activity, recalls, warranty start and remaining coverage. Verify manufacturer certification separately from dealer warranties.
+5. Compare distinct listings of similar year, trim, drivetrain, mileage, condition and certification. Cite dated comparable prices, explain adjustments and identify unusually low prices or conditional discounts. Distinguish asking prices from completed sales.
+6. Estimate a fair price range, opening offer, settlement target and walk-away maximum on the same basis including mandatory dealer fees before government charges. Cap the offer at the applicable budget. Explain the discount needed for any risk.
+7. Check depreciation, insurance, energy, repairs, tires and brakes. For EVs include battery health, warranty, seasonal highway range and charging. For hybrids include warranty, fuel savings, premium payback and first-year risks.
+8. Save dated source links and unresolved questions in Notes. Label seller claims and estimates. Never infer clean history from missing reports. Request proof of equipment, an itemized quote and independent inspection before committing.
+
 ### Monthly Payment
 
 Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over a 60 month term
+
+- Use 5% APR as the comparison assumption. Keep verified promotional rates and alternative down payments in notes. Compare with $250 and $500 monthly scenarios without treating them as eligibility limits.
+- Out-the-door estimate = asking price + mandatory fees and add-ons + transport + estimated tax + title and registration − verified eligible incentives. Count each charge or discount once.
+- Apply the assumed tax to asking price unless a verified taxable base is available. List omitted costs and conditional incentives. Flag incomplete estimates in notes.
+- Use the asking-price estimate for the table. With `P = max(0, out-the-door estimate − 25000)` and `r = APR / 12` as a decimal, payment is `P × r / (1 − (1 + r)^(-60))`, or `P / 60` at zero APR. Round only the final payment.
+
+### Ranking decisions
+
+- Score eligible vehicles in the category order below. Award 0%, 25%, 50%, 75% or 100% of each weight for poor, below average, typical, above average or exceptional results against comparable vehicles.
+- Explain each award with evidence. Missing material evidence keeps the vehicle Pending. Avoid penalizing the same issue twice. Sum unrounded contributions, round once to the nearest integer and use a minimum of 1.
+- Rate the deal separately against adjusted comparable prices as exceptional, good, fair or overpriced. A high vehicle score cannot justify paying above the walk-away maximum.
+
+| Score | Recommendation |
+|---|---|
+| 95–100 | Buy — exceptional, prioritize immediately |
+| 90–94 | Buy — excellent |
+| 85–89 | Buy — very good |
+| 80–84 | Negotiate — good |
+| 75–79 | Negotiate — fair, compare alternatives |
+| 70–74 | Negotiate — substantial discount needed |
+| 1–69 | Pass — poor value |
+
+- Above the walk-away price, use Negotiate if a realistic offer works, otherwise Pass. Use Investigate for unresolved material risks regardless of prior score.
+- Under each vehicle heading, keep the last checked date (YYYY-MM-DD), verdict, requirements and exceptions, pros and cons, category points, comparable links, price targets, cost assumptions, open questions and change history.
+- Before finishing, check VIN uniqueness, links, table column counts, score totals, payment math and descending rank order.
 
 ### Scoring
 
