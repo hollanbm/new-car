@@ -16,6 +16,7 @@ When given a listing, research the vehicle and determine if the car is a good bu
 
 ## Browser-based research
 
+- Run Playwright in headless mode for all vehicle research and investigations.
 - Prefer the Playwright MCP server for Cars.com and other JavaScript-rendered marketplaces. Try it when standard retrieval fails or omits listing details.
 - Inspect expanded equipment lists, pricing disclosures and photos. Follow links to dealer listings, factory window stickers and complimentary CARFAX or AutoCheck reports.
 - Cross-check marketplace claims against the original dealer listing and VIN-specific evidence.
