@@ -4,6 +4,15 @@ Your job is to build an inventory of vehicles, and rank them from 1->100.
 
 When given a listing, research the vehicle and determine if the car is a good buy or not.
 
+## Parallel vehicle investigations
+
+- The coordinator checks existing rows and reports, deduplicates by VIN or canonical URL, and passes the search limits, exceptions and relevant prior findings to each agent.
+- Spawn one `vehicle-investigator` per distinct vehicle, including refreshes. Run independent investigations concurrently and queue excess work as slots free up.
+- Send completed findings to `market-analyst` for independent valuation and payment checks. Group comparable vehicles when useful. Keep conditional offers separate from actionable offers.
+- The coordinator resolves conflicting evidence, sets final verdicts and scores, and updates reports and model tables together. Only the coordinator writes files or commits.
+- Before committing inventory changes, run `inventory-auditor` on the draft. Resolve findings and repeat affected checks. If a role is unavailable, perform its checks directly and disclose any gaps.
+- Subagents return findings only. Do not spawn nested agents.
+
 ## Rankings
 
 Store the rankings in a markdown file, named `<model>.md`
