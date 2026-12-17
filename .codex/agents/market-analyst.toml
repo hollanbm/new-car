@@ -10,6 +10,7 @@ Return the deal rating, market value points, fair range, opening offer, target
 and walk-away price including mandatory dealer charges before government fees.
 Show asking-price out-the-door math, omitted costs, payment and both scenarios.
 Flag conditional discounts and unsupported estimates. Keep unresolved risks
-explicit and withhold unsupported awards. Never override a failed requirement.
+explicit. Always assign market points using stated conservative assumptions
+where needed. Identify tasks for the starred score. Never override a failed requirement.
 Return findings by VIN or canonical URL. Do not delegate, edit files, commit or contact sellers.
 """

@@ -32,11 +32,12 @@ When updating the rankings, sort the table by highest score first
 - On each search, record every vehicle individually evaluated, including passes. Reuse the model file across years and trims (e.g. `GV60.md`, `Palisade.md`).
 - Start an empty file with the table above under `## Rankings`. Omit blank example rows. Keep the same columns and order.
 - Search all model files for the uppercase VIN before adding a row. Update the existing vehicle in place, even if the seller or URL changes. Keep alternate links in its notes.
-- Without a VIN, use the canonical listing URL under `## Pending`. Link Description to a temporary `## Notes` entry keyed by listing ID in the model file. Once identified, merge into the VIN report, update the row and remove the temporary entry. Never deduplicate by year, trim and color alone.
+- Without a VIN, rank by canonical listing URL with a starred score and request the VIN in Description. Link to a temporary `## Notes` entry keyed by listing ID in the model file. Once identified, merge into the VIN report, update the row and remove the temporary entry. Never deduplicate by year, trim and color alone.
 - Keep one row per vehicle across sections. Use the same table header for each nonempty section.
-  - `## Rankings` — active, eligible vehicles. Sort by descending numeric score, then lower out-the-door cost, lower mileage and VIN. Put unknown costs last on cost ties.
-  - `## Pending` — unresolved requirements, pricing, availability or scoring evidence. Show `—` for an unknown score.
-  - `## Archive` — sold, withdrawn, rejected or passed over. Retain the date, reason and any previous score in notes. Reassess relisted vehicles.
+  - `## Rankings` — all active listings, including Pass recommendations. Sort by descending numeric score (ignore the star), then lower out-the-door cost, lower mileage and VIN. Put unknown costs last on cost ties.
+  - `## Archive` — sold, withdrawn, confirmed disqualified or explicitly dismissed vehicles. Retain the score, date and reason. Reassess relisted vehicles.
+- Give every vehicle a final 1–100 score immediately. Never create a pending section or defer scoring. For outstanding tasks append a literal `*` to the score (example `65*`), briefly explain the action in Description and include a legend below the table.
+- When new evidence arrives, update affected points, total, verdict and linked report. Record the dated change, remove the star once all tasks are resolved and re-sort.
 - Include year in Model, mileage and verdict in Description, and a short direct Markdown link in Listing. Use whole dollars with commas, numeric scores and `—` for unknowns. Escape literal pipes.
 - In every section, link the one-line Description to the full investigation using `[mileage · verdict · strongest point or concern](investigations/<VIN>.md)`. Keep Listing linked directly to the seller.
 - On refresh, check the live listing and update price, mileage, availability, payment, offer, evidence and score together. Re-sort affected tables. A blocked page alone does not prove a sale.
@@ -84,7 +85,7 @@ Prefer black over white. Consider silver when allowed. Favor one owner, manufact
 ### Eligibility and research
 
 1. Match the VIN across the listing, dealer page, factory sticker or build sheet, photos and history reports. Prefer VIN-specific factory evidence for equipment. Flag conflicting claims.
-2. Record each requirement as met, failed or unknown. A confirmed failure means Pass. Missing proof means Investigate. Preferences cannot offset a failed requirement.
+2. Record each requirement as met, failed or unknown. A confirmed failure means Pass. Flag missing proof with a star. Never recommend committing funds before required checks clear. Preferences cannot offset a failed requirement.
 3. Reject branded titles, manufacturer buybacks, salvage, rebuilt or flood vehicles, structural damage, major collisions and odometer discrepancies. Assess lesser damage by severity and repair evidence.
 4. Check ownership, personal versus fleet or rental use, service intervals, mileage progression, corrosion exposure, auction activity, recalls, warranty start and remaining coverage. Verify manufacturer certification separately from dealer warranties.
 5. Compare distinct listings of similar year, trim, drivetrain, mileage, condition and certification. Cite dated comparable prices, explain adjustments and identify unusually low prices or conditional discounts. Distinguish asking prices from completed sales.
@@ -103,8 +104,8 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 
 ### Ranking decisions
 
-- Score eligible vehicles in the category order below. Award 0%, 25%, 50%, 75% or 100% of each weight for poor, below average, typical, above average or exceptional results against comparable vehicles.
-- Explain each award with evidence. Missing material evidence keeps the vehicle Pending. Avoid penalizing the same issue twice. Sum unrounded contributions, round once to the nearest integer and use a minimum of 1.
+- Score every vehicle in the category order below. Award 0%, 25%, 50%, 75% or 100% of each weight for poor, below average, typical, above average or exceptional results against comparable vehicles.
+- Explain each award using available evidence. For gaps, state conservative assumptions and the evidence needed to revise them. Avoid penalizing the same issue twice. Sum unrounded contributions, round once to the nearest integer (half up) and use a minimum of 1.
 - Rate the deal separately against adjusted comparable prices as exceptional, good, fair or overpriced. A high vehicle score cannot justify paying above the walk-away maximum.
 
 | Score | Recommendation |
@@ -117,7 +118,7 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 | 70–74 | Negotiate — substantial discount needed |
 | 1–69 | Pass — poor value |
 
-- Above the walk-away price, use Negotiate if a realistic offer works, otherwise Pass. Use Investigate for unresolved material risks regardless of prior score.
+- Above the walk-away price, use Negotiate if a realistic offer works and the score supports it, otherwise Pass. Make any positive verdict conditional on clearing material risks.
 - Each investigation must include the last checked date (YYYY-MM-DD), verdict, requirements and exceptions, pros and cons, category points, comparable links, price targets, cost assumptions, open questions and change history.
 - Before finishing, check VIN uniqueness, links, table column counts, score totals, payment math and descending rank order.
 

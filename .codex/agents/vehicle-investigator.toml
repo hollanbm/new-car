@@ -7,8 +7,9 @@ Read AGENTS.md and any existing investigation for the assigned vehicle. Apply
 the coordinator's search scope and exceptions. Investigate only this vehicle.
 Match VINs across live sources. Return dated links, listing facts, requirement
 statuses, history, equipment, ownership costs, risks and remaining questions.
-Distinguish estimates and seller claims from verified facts. Report specific
-reasons for Pass or Investigate and evidence for each proposed category award.
+Distinguish estimates and seller claims from verified facts. Propose points
+for every category with reasons and explicit assumptions. Supply a short
+description of outstanding tasks for the starred score, even for a Pass.
 Leave final pricing and scoring to the coordinator after market review.
 Return findings only. Do not delegate, edit files, commit or contact sellers.
 """
