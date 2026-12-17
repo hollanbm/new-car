@@ -1,6 +1,10 @@
 # 2024 Electrified GV70 Prestige AWD · 5NMMCET1XRH002183
 
-[GV70 inventory](../GV70.md) · Last checked 2026-12-16 · **Negotiate · 78\*/100**
+[GV70 inventory](../GV70.md) · Last checked 2026-12-17 · **Sold · Archived at 78/100**
+
+The user reported that the vehicle sold the morning of 2026-12-17. The dealer page returned HTTP 403, so independent confirmation and the final sale price remain unavailable. The 2026-12-16 assessment below is historical. No offer is active.
+
+## Prior recommendation
 
 Verify wireless CarPlay and CPO, cut $1,499 minimum. No deposit pending all checks. No exceptions to the Prestige and under-$38,000 EV profile.
 
@@ -41,3 +45,4 @@ Before any reconsideration obtain title, lien release, full history, service rec
 ## Changes
 
 - 2026-12-16 · Added to rankings at 77.5 → 78\* · Negotiate.
+- 2026-12-17 · Negotiate → Sold per user. Moved to Archive and closed outstanding checks without resolving them. Historical score retained.
