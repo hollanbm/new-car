@@ -23,15 +23,15 @@ When updating the rankings, sort the table by highest score first
 - On each search, record every vehicle individually evaluated, including passes. Reuse the model file across years and trims (e.g. `GV60.md`, `Palisade.md`).
 - Start an empty file with the table above under `## Rankings`. Omit blank example rows. Keep the same columns and order.
 - Search all model files for the uppercase VIN before adding a row. Update the existing vehicle in place, even if the seller or URL changes. Keep alternate links in its notes.
-- Without a VIN, use the canonical listing URL under `## Pending`. Merge when identified. Never deduplicate by year, trim and color alone.
+- Without a VIN, use the canonical listing URL under `## Pending`. Link Description to a temporary `## Notes` entry keyed by listing ID in the model file. Once identified, merge into the VIN report, update the row and remove the temporary entry. Never deduplicate by year, trim and color alone.
 - Keep one row per vehicle across sections. Use the same table header for each nonempty section.
   - `## Rankings` — active, eligible vehicles. Sort by descending numeric score, then lower out-the-door cost, lower mileage and VIN. Put unknown costs last on cost ties.
   - `## Pending` — unresolved requirements, pricing, availability or scoring evidence. Show `—` for an unknown score.
   - `## Archive` — sold, withdrawn, rejected or passed over. Retain the date, reason and any previous score in notes. Reassess relisted vehicles.
 - Include year in Model, mileage and verdict in Description, and a short direct Markdown link in Listing. Use whole dollars with commas, numeric scores and `—` for unknowns. Escape literal pipes.
-- Keep Description to one line with the strongest selling point or concern. Link it to a stable heading under `## Notes` keyed by VIN or listing ID.
+- In every section, link the one-line Description to the full investigation using `[mileage · verdict · strongest point or concern](investigations/<VIN>.md)`. Keep Listing linked directly to the seller.
 - On refresh, check the live listing and update price, mileage, availability, payment, offer, evidence and score together. Re-sort affected tables. A blocked page alone does not prove a sale.
-- Keep one current note per vehicle. Append dated changes only for material differences (old → new price, score, status or findings). Preserve user notes and unrelated rows.
+- Store one current investigation per uppercase VIN in `investigations/<VIN>.md`. Include the vehicle and VIN in the heading and link back to the model file. Update this file in place across relistings and status changes. Append dated changes only for material differences (old → new price, score, status or findings). Preserve user notes and unrelated rows.
 - Report additions, changes, removals from active rankings and the current leader. Never claim untouched listings were refreshed.
 
 ### Search scope
@@ -81,7 +81,7 @@ Prefer black over white. Consider silver when allowed. Favor one owner, manufact
 5. Compare distinct listings of similar year, trim, drivetrain, mileage, condition and certification. Cite dated comparable prices, explain adjustments and identify unusually low prices or conditional discounts. Distinguish asking prices from completed sales.
 6. Estimate a fair price range, opening offer, settlement target and walk-away maximum on the same basis including mandatory dealer fees before government charges. Cap the offer at the applicable budget. Explain the discount needed for any risk.
 7. Check depreciation, insurance, energy, repairs, tires and brakes. For EVs include battery health, warranty, seasonal highway range and charging. For hybrids include warranty, fuel savings, premium payback and first-year risks.
-8. Save dated source links and unresolved questions in Notes. Label seller claims and estimates. Never infer clean history from missing reports. Request proof of equipment, an itemized quote and independent inspection before committing.
+8. Save dated source links and unresolved questions in the investigation. Label seller claims and estimates. Never infer clean history from missing reports. Request proof of equipment, an itemized quote and independent inspection before committing.
 
 ### Monthly Payment
 
@@ -109,7 +109,7 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 | 1–69 | Pass — poor value |
 
 - Above the walk-away price, use Negotiate if a realistic offer works, otherwise Pass. Use Investigate for unresolved material risks regardless of prior score.
-- Under each vehicle heading, keep the last checked date (YYYY-MM-DD), verdict, requirements and exceptions, pros and cons, category points, comparable links, price targets, cost assumptions, open questions and change history.
+- Each investigation must include the last checked date (YYYY-MM-DD), verdict, requirements and exceptions, pros and cons, category points, comparable links, price targets, cost assumptions, open questions and change history.
 - Before finishing, check VIN uniqueness, links, table column counts, score totals, payment math and descending rank order.
 
 ### Scoring
