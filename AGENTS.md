@@ -47,7 +47,6 @@ When updating the rankings, sort the table by highest score first
 | Palisade | 2024–2025 Calligraphy Night Edition AWD under $38,000 |
 | Replacement Palisade | 2021 Limited or Calligraphy AWD around $24,000–$25,000. Use ≤75,000 miles only when requested for this search |
 | Used EV | Under $38,000, 2024+ GV60 Advanced or Performance, Electrified GV70 Prestige, or well-equipped LYRIQ Luxury or Sport |
-| BMW M3 | 2022+ six-speed manual with HUD. Flag any AWD or remote-start conflict for explicit exception |
 
 
 ### Requirements
