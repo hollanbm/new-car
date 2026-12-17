@@ -8,10 +8,19 @@ When given a listing, research the vehicle and determine if the car is a good bu
 
 - The coordinator checks existing rows and reports, deduplicates by VIN or canonical URL, and passes the search limits, exceptions and relevant prior findings to each agent.
 - Spawn one `vehicle-investigator` per distinct vehicle, including refreshes. Run independent investigations concurrently and queue excess work as slots free up.
+- Each investigator should use available browser automation independently for assigned listings. Use separate tabs and leave other agents' tabs untouched.
 - Send completed findings to `market-analyst` for independent valuation and payment checks. Group comparable vehicles when useful. Keep conditional offers separate from actionable offers.
 - The coordinator resolves conflicting evidence, sets final verdicts and scores, and updates reports and model tables together. Only the coordinator writes files or commits.
 - Before committing inventory changes, run `inventory-auditor` on the draft. Resolve findings and repeat affected checks. If a role is unavailable, perform its checks directly and disclose any gaps.
 - Subagents return findings only. Do not spawn nested agents.
+
+## Browser-based research
+
+- Prefer the Playwright MCP server for Cars.com and other JavaScript-rendered marketplaces. Try it when standard retrieval fails or omits listing details.
+- Inspect expanded equipment lists, pricing disclosures and photos. Follow links to dealer listings, factory window stickers and complimentary CARFAX or AutoCheck reports.
+- Cross-check marketplace claims against the original dealer listing and VIN-specific evidence.
+- If access remains blocked, search other sources by VIN or by dealer name and stock number. Record unresolved access limits in the investigation. A blocked page alone does not establish that a listing was sold or withdrawn.
+- Obtain explicit user approval before submitting inquiries, requesting quotes, contacting dealers or sharing personal information.
 
 ## Rankings
 
