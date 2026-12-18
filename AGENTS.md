@@ -4,6 +4,17 @@ Your job is to build an inventory of vehicles, and rank them from 1->100.
 
 When given a listing, research the vehicle and determine if the car is a good buy or not.
 
+## Public repository
+
+This repository is public. Its contents and Git history are publicly accessible.
+Vehicle rankings and investigations are published through GitHub Pages.
+
+- Never commit personal information, credentials, secrets or private correspondence.
+- Use publicly available vehicle information and source links.
+- Remove sensitive query parameters and session identifiers from URLs.
+- Keep browser artifacts, temporary downloads and local configuration out of Git.
+- Write investigation findings for a public audience.
+
 ## Parallel vehicle investigations
 
 - The coordinator checks existing rows and reports, deduplicates by VIN or canonical URL, and passes the search limits, exceptions and relevant prior findings to each agent.
@@ -25,7 +36,7 @@ When given a listing, research the vehicle and determine if the car is a good bu
 
 ## Rankings
 
-Store the rankings in a markdown file, named `<model>.md`
+Store the rankings in a markdown file, at `docs/models/<model>.md`
 
 ```markdown
 | Make | Model | Trim | VIN | Asking Price | Opening Offer | Description | Listing | Monthly Payment | Score |
@@ -40,8 +51,8 @@ When updating the rankings, sort the table by highest score first
 ### Maintaining the inventory
 
 - On each search, record every vehicle individually evaluated, including passes. Reuse the model file across years and trims (e.g. `GV60.md`, `Palisade.md`).
-- Start an empty file with the table above under `## Rankings`. Omit blank example rows. Keep the same columns and order.
-- Search all model files for the uppercase VIN before adding a row. Update the existing vehicle in place, even if the seller or URL changes. Keep alternate links in its notes.
+- Start a new model page with `# <model>`, then add the table above under `## Rankings`. Omit blank example rows. Keep the same columns and order.
+- Search all files in `docs/models/` for the uppercase VIN before adding a row. Update the existing vehicle in place, even if the seller or URL changes. Keep alternate links in its notes.
 - Without a VIN, rank by canonical listing URL with a starred score and request the VIN in Description. Link to a temporary `## Notes` entry keyed by listing ID in the model file. Once identified, merge into the VIN report, update the row and remove the temporary entry. Never deduplicate by year, trim and color alone.
 - Keep one row per vehicle across sections. Use the same table header for each nonempty section.
   - `## Rankings` — all active listings, including Pass recommendations. Sort by descending numeric score (ignore the star), then lower out-the-door cost, lower mileage and VIN. Put unknown costs last on cost ties.
@@ -49,10 +60,10 @@ When updating the rankings, sort the table by highest score first
 - Give every vehicle a final 1–100 score immediately. Never create a pending section or defer scoring. For outstanding tasks append a literal `*` to the score (example `65*`), briefly explain the action in Description and include a legend below the table.
 - When new evidence arrives, update affected points, total, verdict and linked report. Record the dated change, remove the star once all tasks are resolved and re-sort.
 - Include year in Model, mileage and verdict in Description, and a short direct Markdown link in Listing. Use whole dollars with commas, numeric scores and `—` for unknowns. Escape literal pipes.
-- In every section, link the one-line Description to the full investigation using `[mileage · verdict · strongest point or concern](investigations/<VIN>.md)`. Keep Listing linked directly to the seller.
+- In every section, link the one-line Description to the full investigation using `[mileage · verdict · strongest point or concern](../investigations/<VIN>.md)`. Keep Listing linked directly to the seller.
 - Copy the investigation’s opening offer into the table even for Pass or starred rows. Explain conditional offers below the table. Use `—` only when no defensible offer exists and explain why in the report.
 - On refresh, check the live listing and update price, mileage, availability, payment, offer, evidence and score together. Re-sort affected tables. A blocked page alone does not prove a sale.
-- Store one current investigation per uppercase VIN in `investigations/<VIN>.md`. Include the vehicle and VIN in the heading and link back to the model file. Update this file in place across relistings and status changes. Append dated changes only for material differences (old → new price, score, status or findings). Preserve user notes and unrelated rows.
+- Store one current investigation per uppercase VIN in `docs/investigations/<VIN>.md`. Include the vehicle and VIN in the heading and link back to `../models/<model>.md`. Update this file in place across relistings and status changes. Append dated changes only for material differences (old → new price, score, status or findings). Preserve user notes and unrelated rows.
 - Report additions, changes, removals from active rankings and the current leader. Never claim untouched listings were refreshed.
 
 ### Search scope

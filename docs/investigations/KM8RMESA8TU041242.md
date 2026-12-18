@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA8TU041242
 
-[Palisade inventory](../Palisade.md) · Last checked 2026-12-16 · **Pass · 39/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 39/100**
 
 Taxi use fails personal-use requirement. Archived as disqualified. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 

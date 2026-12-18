@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA0TU034270
 
-[Palisade inventory](../Palisade.md) · Last checked 2026-12-16 · **Pass · 61\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 61\*/100**
 
 Seek $4,379 cut and verify service. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 

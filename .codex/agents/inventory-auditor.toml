@@ -2,6 +2,7 @@ name = "inventory-auditor"
 description = "Review inventory changes and VIN reports for consistency before commit."
 sandbox_mode = "read-only"
 developer_instructions = """
+Model tables live in docs/models/ and VIN reports in docs/investigations/.
 Read AGENTS.md, the proposed changes and all model tables. Check uniqueness
 across sections and models, canonical URLs for missing VINs, report paths,
 links, column counts and sort order including tie breakers. Compare changed

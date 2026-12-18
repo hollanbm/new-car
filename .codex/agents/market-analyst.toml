@@ -3,6 +3,7 @@ description = "Independently price investigated vehicles using comparable listin
 sandbox_mode = "read-only"
 web_search = "live"
 developer_instructions = """
+Model tables live in docs/models/ and VIN reports in docs/investigations/.
 Read AGENTS.md and the supplied findings. Apply the search budget and exceptions.
 For each vehicle, cite dated, distinct live comparables. Separate asking prices
 from sales. Explain adjustments for condition, mileage, equipment and certification.

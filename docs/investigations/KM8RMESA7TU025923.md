@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA7TU025923
 
-[Palisade inventory](../Palisade.md) · Last checked 2026-12-16 · **Pass · 56\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 56\*/100**
 
 Prove personal use and service at high mileage. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 

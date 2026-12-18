@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA8TU029687
 
-[Palisade inventory](../Palisade.md)
+[Palisade inventory](../models/Palisade.md)
 
 **2026-12-17 · 48/100 · Pass · Archived.** No exceptions. [CARFAX](https://www.carfax.com/Used-Hyundai-Palisade-Topeka-KS_w9602_c4199) identifies this VIN as a buyback with a lemon title. Clean title failed. No offer, settlement or walk-away price applies.
 

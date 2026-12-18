@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA5TU025936
 
-[Palisade inventory](../Palisade.md) · Last checked 2026-12-17 · **60\* / 100 · Pass** · No exceptions.
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **60\* / 100 · Pass** · No exceptions.
 
 The factory equipment is an excellent match. Resolve the lien, availability, maintenance gap and safety recall before reconsidering.
 

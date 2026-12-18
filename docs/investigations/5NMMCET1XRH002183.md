@@ -1,6 +1,6 @@
 # 2024 Electrified GV70 Prestige AWD · 5NMMCET1XRH002183
 
-[GV70 inventory](../GV70.md) · Last checked 2026-12-17 · **Sold · Archived at 78/100**
+[GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Sold · Archived at 78/100**
 
 The user reported that the vehicle sold the morning of 2026-12-17. The dealer page returned HTTP 403, so independent confirmation and the final sale price remain unavailable. The 2026-12-16 assessment below is historical. No offer is active.
 

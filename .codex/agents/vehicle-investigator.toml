@@ -3,6 +3,7 @@ description = "Research one vehicle listing against the project purchase criteri
 sandbox_mode = "read-only"
 web_search = "live"
 developer_instructions = """
+Model tables live in docs/models/ and VIN reports in docs/investigations/.
 Read AGENTS.md and any existing investigation for the assigned vehicle. Apply
 the coordinator's search scope and exceptions. Investigate only this vehicle.
 Match VINs across live sources. Return dated links, listing facts, requirement

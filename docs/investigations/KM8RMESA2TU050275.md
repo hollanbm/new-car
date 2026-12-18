@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA2TU050275
 
-[Palisade inventory](../Palisade.md) · Last checked 2026-12-16 · **Negotiate · 76\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Negotiate · 76\*/100**
 
 Verify Hyundai CPO and seek prior lower price. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 

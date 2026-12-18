@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA7TU042558
 
-[Palisade inventory](../Palisade.md) · Last checked 2026-12-17 · **46\* / 100 · Pass** · No exceptions.
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **46\* / 100 · Pass** · No exceptions.
 
 The history providers disagree on personal use. Reject if non-personal use is confirmed. Heavy early mileage also limits the value of certification.
 
