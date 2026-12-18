@@ -156,3 +156,10 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 | Cost of ownership | **10** | Depreciation, insurance, fuel, maintenance and financing |
 | Dealer and logistics | **5** | Dealer reputation, fees, distance and transportation |
 | **Total** | **100** | |
+
+## Documentation
+
+- Add models under `docs/models/` and reports under `docs/investigations/`. Use the exact table header above. Keep filenames and relative links case-sensitive.
+- Update `docs/methodology.md` when purchase criteria, scoring or payment assumptions change.
+- Preview with `mise run docs`. Run `mise run docs-test` before committing documentation or inventory edits.
+- The build generates `docs/index.md` and `docs/investigations/index.md`. Never edit or commit these generated pages. Successful builds on main publish to GitHub Pages.

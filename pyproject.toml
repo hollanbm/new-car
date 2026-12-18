@@ -1,0 +1,12 @@
+[project]
+name = "new-car"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["zensical>=0.1.6"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov", "playwright", "beautifulsoup4", "watchfiles"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "--cov=scripts --cov-branch --cov-fail-under=100 --cov-report=term-missing"

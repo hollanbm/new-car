@@ -1,0 +1,12 @@
+.md-grid { max-width: 86rem; }
+.md-typeset table:has([data-verdict]) td { vertical-align: middle; }
+.md-typeset table:has([data-verdict]) td:has([data-verdict]) { min-width: 14rem; }
+.md-typeset table:has([data-verdict]) td:nth-child(2) { min-width: 8rem; }
+.md-typeset table:has([data-verdict]) [data-verdict] {
+  display: block;
+  border-inline-start: .18rem solid var(--md-default-fg-color--lighter);
+  padding-inline-start: .55rem;
+}
+table:has([data-verdict]) [data-verdict="Buy"] { --md-default-fg-color--lighter: #16a37a; }
+table:has([data-verdict]) [data-verdict="Negotiate"] { --md-default-fg-color--lighter: #d99520; }
+table:has([data-verdict]) [data-verdict="Pass"] { --md-default-fg-color--lighter: #d65f69; }

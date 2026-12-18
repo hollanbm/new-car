@@ -1,0 +1,48 @@
+# How the rankings work
+
+Scores compare vehicles on a 100-point scale. A confirmed failure of any requirement means **Pass**, even when the score is high. A star marks outstanding checks. The report for each VIN records any exceptions, evidence and the last review date.
+
+## What qualifies
+
+The search targets $50,000 or less with a $60,000 ceiling. Individual searches may have tighter limits.
+
+- Black leather interior, all-wheel drive, a head-up display and remote start
+- Native wireless Apple CarPlay on newer cars, at least wired CarPlay on older cars
+- Clean title, personal use and fewer than 60,000 miles
+
+Black paint ranks ahead of white. Lower mileage, a clean accident history, one owner, manufacturer certification, a surround-view camera and a digital rearview mirror all help. Branded titles, buybacks, structural damage, major collisions and odometer discrepancies disqualify a vehicle.
+
+## Scoring
+
+Each category earns 0%, 25%, 50%, 75% or 100% of its weight. Add the contributions, round once with halves rounded up and use a minimum of one point.
+
+| Category | Weight | What I evaluate |
+|---|---:|---|
+| Market value | **25** | Asking price compared with equivalent vehicles |
+| Vehicle history | **20** | Accidents, title, ownership, maintenance and usage |
+| Features and configuration | **15** | Required equipment, trim, packages and colors |
+| Mileage and age | **15** | Total mileage, annual mileage and remaining useful life |
+| Warranty and reliability | **10** | Factory warranty, CPO, known problems and recalls |
+| Cost of ownership | **10** | Depreciation, insurance, fuel, maintenance and financing |
+| Dealer and logistics | **5** | Dealer reputation, fees, distance and transportation |
+| **Total** | **100** | |
+
+## Recommendations
+
+| Score | Recommendation |
+|---|---|
+| 95–100 | Buy — exceptional, prioritize immediately |
+| 90–94 | Buy — excellent |
+| 85–89 | Buy — very good |
+| 80–84 | Negotiate — good |
+| 75–79 | Negotiate — fair, compare alternatives |
+| 70–74 | Negotiate — substantial discount needed |
+| 1–69 | Pass — poor value |
+
+A strong score never justifies paying above the walk-away price. Check the VIN report for the settlement target and conditions. Verify equipment and history, obtain an itemized quote and complete an independent inspection before committing funds.
+
+## Cost comparison
+
+Opening offers include mandatory dealer charges and exclude government charges. Monthly payments start with the asking price, add required fees, transport, estimated tax, title and registration, then subtract verified incentives. Reports identify costs that remain unknown.
+
+The comparison assumes 6% tax on the asking price unless the taxable base is known. After $25,000 down, the remaining balance is financed at 5% APR for 60 months. The $250 and $500 monthly scenarios are reference points. They do not determine eligibility.

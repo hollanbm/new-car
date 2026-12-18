@@ -1,2 +1,28 @@
 [tools]
 playwright = "latest"
+uv = "latest"
+
+[tasks.docs]
+description = "Preview the inventory at http://localhost:8000"
+run = """
+uv run --locked python scripts/build_docs.py
+uv run --locked watchfiles 'python scripts/build_docs.py' docs/models &
+watcher=$!
+trap 'kill "$watcher"' EXIT
+uv run --locked zensical serve
+"""
+
+[tasks.docs-build]
+description = "Generate the rankings and build the site"
+run = """
+uv run --locked python scripts/build_docs.py
+uv run --locked zensical build --clean --strict
+"""
+
+[tasks.docs-test]
+description = "Build and test inventory pages in Chromium"
+depends = ["docs-build"]
+run = """
+uv run --locked playwright install --only-shell chromium
+uv run --locked pytest tests/docs
+"""
