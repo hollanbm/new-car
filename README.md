@@ -14,6 +14,8 @@ Compare active listings by score, asking price and estimated payment. Select a v
 
 Install [Mise](https://mise.jdx.dev/) and run `mise install` from this repository. The project uses uv and the committed lockfile.
 
+Run `pre-commit install` once per clone to enable the Git hook. Use `pre-commit run --all-files` to check the whole repository. The hook runs inventory tests on every commit, including deletions. The full site build and browser tests run separately.
+
 | Command | Result |
 |---|---|
 | `mise run docs` | Preview at <http://localhost:8000> with live reload |
