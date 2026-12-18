@@ -4,7 +4,7 @@ Scores compare vehicles on a 100-point scale. A confirmed failure of any require
 
 ## What qualifies
 
-The search targets $50,000 or less with a $60,000 ceiling. Individual searches may have tighter limits.
+The search targets $50,000 or less with a $60,000 ceiling. Used EVs under $38,000 are preferred. Higher-priced EVs remain eligible up to the general ceiling unless a search specifies a tighter limit.
 
 - Black leather interior, all-wheel drive, a head-up display and remote start
 - Native wireless Apple CarPlay on newer cars, at least wired CarPlay on older cars

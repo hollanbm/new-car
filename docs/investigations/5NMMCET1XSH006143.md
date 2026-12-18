@@ -2,7 +2,7 @@
 
 [GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Pass · 63*/100**
 
-[Genesis of Milwaukee](https://www.genesismilwaukee.com/inventory/certified-used-2025-genesis-electrified-gv70-prestige-awd-4d-sport-utility-5nmmcet1xsh006143/) lists PW1356 at $49,353 plus $499 service fee, **$49,852 before government charges**. That exceeds the used EV maximum of $37,999 by $11,853. The full CARFAX supports personal use. No exceptions. The necessary price cut is implausible, so no opening offer, settlement target or walk-away price.
+[Genesis of Milwaukee](https://www.genesismilwaukee.com/inventory/certified-used-2025-genesis-electrified-gv70-prestige-awd-4d-sport-utility-5nmmcet1xsh006143/) lists PW1356 at $49,353 plus $499 service fee, **$49,852 before government charges**. The price fits the $50,000 target but exceeds the estimated fair range. CARFAX supports personal use. Keep active as a Pass at this price.
 
 ## History and equipment
 
@@ -26,7 +26,9 @@ The seller advertises Genesis CPO. Obtain enrollment, signed 191-point inspectio
 
 ## Value and payment
 
-**Overpriced.** [CARFAX 2025 Prestige listings](https://www.carfax.com/Used-2025-Genesis-GV70-Prestige_x54240) checked 2026-12-17 show Littleton certified electric AWD examples ending 003939 at $43,789 with 27,396 miles and 005564 at $45,699 with 24,466 miles, fees included. Both report one personal owner and no damage. Add about $150 per 1,000 fewer miles ($1,172 and $732) for comparable certification. Estimated fair range **$44,500–$47,000** including dealer fees before government charges. Asking prices only. Even the low end exceeds budget.
+**Overpriced.** [CARFAX 2025 Prestige listings](https://www.carfax.com/Used-2025-Genesis-GV70-Prestige_x54240) checked 2026-12-17 show Littleton certified electric AWD examples ending 003939 at $43,789 with 27,396 miles and 005564 at $45,699 with 24,466 miles, fees included. Both report one personal owner and no damage. Add about $150 per 1,000 fewer miles ($1,172 and $732) for comparable certification. Estimated fair range **$44,500–$47,000** including dealer fees before government charges. Asking prices only. The ask is $2,852 above the high end.
+
+Only after confirming CPO enrollment, title, service records, battery, charging, wireless operation and independent inspection, open at **$43,500**, target **$45,000** and walk above **$46,500** including the service fee before government charges. The opening is close to the cheaper Littleton ask, the target reflects its mileage adjustment and the maximum tracks the adjusted white example ending 005564. Require at least $3,352 off the current total.
 
 $49,353 + $499 + $2,961.18 assumed tax on the vehicle = **$52,813.18 estimated out the door**. No incentives assumed. Excludes delivery, title, registration, tax on fees and any undisclosed extras. Confirm cash price and mandatory charges in writing. At $25,000 down, 5% APR and 60 months, $27,813.18 financed means **$525/month**, above both $250 and $500 scenarios ($38,248 and $51,495 out the door).
 
@@ -49,3 +51,4 @@ $49,353 + $499 + $2,961.18 assumed tax on the vehicle = **$52,813.18 estimated o
 
 - 2026-12-17 — Added directly to Archive for non-personal use and price. Star flags wireless, CPO, battery and history checks if revisited.
 - 2026-12-17 — Full CARFAX changed non-personal classification to personal lease. History 10 → 15, total 58* → 63*. Removed the use discount. Remains archived for price alone.
+- 2026-12-17 — Restored to Rankings when the $38,000 EV preference was clarified. No price or score change. Conditional opening added.
