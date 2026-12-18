@@ -1,12 +1,14 @@
 # 2025 Genesis Electrified GV70 Prestige AWD · 5NMMCET1XSH006143
 
-[GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Pass · 58*/100**
+[GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Pass · 63*/100**
 
-[Genesis of Milwaukee](https://www.genesismilwaukee.com/inventory/certified-used-2025-genesis-electrified-gv70-prestige-awd-4d-sport-utility-5nmmcet1xsh006143/) lists PW1356 at $49,353 plus $499 service fee, **$49,852 before government charges**. That exceeds the used EV maximum of $37,999 by $11,853. AutoCheck also reports non-personal use. No exceptions. Neither a plausible discount nor certification resolves both failures, so no opening offer, settlement target or walk-away price.
+[Genesis of Milwaukee](https://www.genesismilwaukee.com/inventory/certified-used-2025-genesis-electrified-gv70-prestige-awd-4d-sport-utility-5nmmcet1xsh006143/) lists PW1356 at $49,353 plus $499 service fee, **$49,852 before government charges**. That exceeds the used EV maximum of $37,999 by $11,853. The full CARFAX supports personal use. No exceptions. The necessary price cut is implausible, so no opening offer, settlement target or walk-away price.
 
 ## History and equipment
 
-[Cars.com AutoCheck summary](https://www.cars.com/shopping/genesis/new_berlin-wi/) matches VIN and stock. **Clean title met, personal use failed**. One owner, no reported accidents or damage. Seller claims clean one-owner CARFAX. The full report did not load. Obtain registration and use classification, title, service intervals, transfer and auction records, odometer history and prior locations to assess winter exposure. Do not assume rental specifically.
+**Clean title and personal use met.** The 2026-12-17 CARFAX for this VIN (pp. 1–3) shows a single Wisconsin personal lease. The DMV recorded personal lease registration at 53 miles on 2025-04-03, renewed in March 2026. That specific record outweighs the generic non-personal flag in the [Cars.com AutoCheck summary](https://www.cars.com/shopping/genesis/new_berlin-wi/). Verify the original title and lease release before purchase. No reported damage, title brands, rollback or open recalls.
+
+CARFAX estimates 12,304 miles/year. A Brookfield dealer advertised it October 27, 2026, followed by a manufacturer lease return October 29, the Milwaukee listing at 19,571 miles November 3 and a Genesis CPO offer November 5. The only logged service is resale preparation on November 13 at 19,577 miles, including a brake check, cabin filter and wipers. Obtain earlier maintenance receipts. No auction entry shown. Inspect for Wisconsin road salt exposure.
 
 **Met per dealer and VIN evidence** — black interior, Nappa leather, HUD, AWD, under 60,000 miles and [remote start](https://www.capitalone.com/cars/vehicle-details/2025/Genesis/Electrified%2BGV70/Advanced/5NMMCET1XSH006143). The [dealer-prepared Genesis Certified sticker](https://www.genesismilwaukee.com/dealer-inspire-inventory/window-stickers/genesis/?vin=5NMMCET1XSH006143) confirms Prestige equipment despite Advanced wording in the narrative and marketplace feeds. Alta White over Monotone Black, surround view, heated and ventilated fronts, heated rear seats, highway assist, smart cruise, 3D cluster and Lexicon audio are strong positives. Sticker shows 19,571 miles versus 19,577 listed. Use **19,584 miles** from the [dashboard](https://vehicle-images.carscommerce.inc/439b-110010013/5NMMCET1XSH006143/acde690d6eaba8421ca76e21cf97df9c.jpg). The [cabin](https://vehicle-images.carscommerce.inc/f505-110010013/5NMMCET1XSH006143/a9c457ea3d127a0538733a77fd25266f.jpg) and [surround view](https://vehicle-images.carscommerce.inc/1449-110010013/5NMMCET1XSH006143/c55b10c352248dad22fd0ce14a905d67.jpg) match the sticker. Verify VIN plate and original factory label.
 
@@ -20,11 +22,11 @@ The 77.4 kWh pack has a 236-mile EPA rating. [Car and Driver](https://www.carand
 
 At [37 kWh/100 miles](https://www.energystar.gov/products/ev_chargers/electric-vehicles-and-hybrids/details/48353), 12,000 miles costs about $710 at $0.16/kWh at home or $2,131 at $0.48/kWh on public chargers. Quote comprehensive insurance by VIN. Luxury EV depreciation, tires and out-of-warranty electronics can outweigh fuel savings.
 
-The seller advertises Genesis CPO. Obtain enrollment, signed 191-point inspection, original start date and $50 per-visit deductible terms. Under [Genesis coverage](https://www.genesis.com/us/en/ownership/warranty) up to 55,416 comprehensive miles and 80,416 powertrain or EV battery miles could remain, subject to six- and ten-year limits respectively from original service. Verify transfer and exclusions separately. Calendar balance unknown.
+The seller advertises Genesis CPO. Obtain enrollment, signed 191-point inspection, original start date and $50 per-visit deductible terms. Under [Genesis coverage](https://www.genesis.com/us/en/ownership/warranty) up to 55,416 comprehensive miles and 80,416 powertrain or EV battery miles could remain, subject to six- and ten-year limits respectively from original service. Verify transfer and exclusions separately. Using April 2025 registration as a proxy, basic coverage could run to April 2030 or another 40,416 miles at the photographed reading, CPO comprehensive to April 2031 and eligible ten-year coverage to April 2035, whichever limit arrives first.
 
 ## Value and payment
 
-**Overpriced.** [CARFAX 2025 Prestige listings](https://www.carfax.com/Used-2025-Genesis-GV70-Prestige_x54240) checked 2026-12-17 show Littleton certified electric AWD examples ending 003939 at $43,789 with 27,396 miles and 005564 at $45,699 with 24,466 miles, fees included. Both report one personal owner and no damage. Add about $150 per 1,000 fewer miles ($1,172 and $732) for comparable certification. Allow roughly $1,000 less for non-personal use pending records. Estimated fair range **$43,500–$46,000** including dealer fees before government charges. Asking prices only. Even the low end exceeds budget.
+**Overpriced.** [CARFAX 2025 Prestige listings](https://www.carfax.com/Used-2025-Genesis-GV70-Prestige_x54240) checked 2026-12-17 show Littleton certified electric AWD examples ending 003939 at $43,789 with 27,396 miles and 005564 at $45,699 with 24,466 miles, fees included. Both report one personal owner and no damage. Add about $150 per 1,000 fewer miles ($1,172 and $732) for comparable certification. Estimated fair range **$44,500–$47,000** including dealer fees before government charges. Asking prices only. Even the low end exceeds budget.
 
 $49,353 + $499 + $2,961.18 assumed tax on the vehicle = **$52,813.18 estimated out the door**. No incentives assumed. Excludes delivery, title, registration, tax on fees and any undisclosed extras. Confirm cash price and mandatory charges in writing. At $25,000 down, 5% APR and 60 months, $27,813.18 financed means **$525/month**, above both $250 and $500 scenarios ($38,248 and $51,495 out the door).
 
@@ -35,14 +37,15 @@ $49,353 + $499 + $2,961.18 assumed tax on the vehicle = **$52,813.18 estimated o
 | Category | Points | Basis |
 |---|---:|---|
 | Market value | 6.25/25 | Above adjusted certified peers |
-| Vehicle history | 10/20 | Clean one-owner summary, non-personal use and incomplete maintenance records |
+| Vehicle history | 15/20 | One documented personal lease and clean title history, but only resale service logged |
 | Features and configuration | 11.25/15 | Preferred color combination and documented Prestige equipment, wireless pending |
 | Mileage and age | 11.25/15 | Recent model with fewer miles than both peers |
 | Warranty and reliability | 7.5/10 | Advertised manufacturer certification and no open campaigns, battery health unknown |
 | Cost of ownership | 5/10 | Low home energy costs offset by resale and equipment costs |
 | Dealer and logistics | 3.75/5 | Cars.com shows 4.7 rating and dealer discloses service fee, shipping unknown |
-| **Total** | **58*/100** | 55 + 3 = 58 · Pass |
+| **Total** | **63*/100** | 60 + 3 = 63 · Pass |
 
 ## Change history
 
 - 2026-12-17 — Added directly to Archive for non-personal use and price. Star flags wireless, CPO, battery and history checks if revisited.
+- 2026-12-17 — Full CARFAX changed non-personal classification to personal lease. History 10 → 15, total 58* → 63*. Removed the use discount. Remains archived for price alone.
