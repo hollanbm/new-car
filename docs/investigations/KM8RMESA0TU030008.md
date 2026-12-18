@@ -34,6 +34,8 @@ $50,495 vehicle + $250 fee + $3,030 estimated tax at 6% of vehicle price ≈ $53
 | Cost of ownership | 5/10 | Fuel savings offset by resale exposure and tire costs. |
 | Dealer and logistics | 2.5/5 | Clear dealer arithmetic, shipping and recent reputation unverified. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Albany, OR](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Hyundai%20of%20Albany%20Albany%20OR) takes 34 to 40 hr. Base 57.5 + 0 bonus → **58\***.
+
 ## Ownership and outstanding checks
 
 [Hyundai’s Calligraphy specifications](https://aws-sweb.hyundaiusa.com/us/en/vehicles/2026-palisade-hybrid/calligraphy) support native wireless Apple CarPlay, HUD, digital mirror and surround cameras. Verify the dash VIN against the build sheet and test these features, remote start and wireless pairing in person.

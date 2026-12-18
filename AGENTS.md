@@ -127,7 +127,9 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 ### Ranking decisions
 
 - Score every vehicle in the category order below. Award 0%, 25%, 50%, 75% or 100% of each weight for poor, below average, typical, above average or exceptional results against comparable vehicles.
-- Explain each award using available evidence. For gaps, state conservative assumptions and the evidence needed to revise them. Avoid penalizing the same issue twice. Sum unrounded contributions, round once to the nearest integer (half up) and use a minimum of 1.
+- Explain each award using available evidence. For gaps, state conservative assumptions and the evidence needed to revise them. Avoid penalizing the same issue twice. Add the proximity bonus to the unrounded category total, round once to the nearest integer (half up) and clamp to 1–100.
+- For every model, add 3 points for a typical one-way drive under 8 hours from Louisville, KY to the vehicle’s verified pickup dealership. Use Google Maps driving directions without live traffic. Record the destination, dated route link, estimated duration, bonus and score calculation in the report. Count drive time only here.
+- Award 0 bonus points at 8 hours or more. If the pickup location or typical time is unknown, or the estimate spans 8 hours, award 0 provisionally, star the score and identify the missing check. Recheck on refresh or relocation. Keep archived scores until relisting. Eligibility and price limits still apply.
 - Rate the deal separately against adjusted comparable prices as exceptional, good, fair or overpriced. A high vehicle score cannot justify paying above the walk-away maximum.
 
 | Score | Recommendation |
@@ -154,8 +156,8 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 | Mileage and age | **15** | Total mileage, annual mileage and remaining useful life |
 | Warranty and reliability | **10** | Factory warranty, CPO, known problems and recalls |
 | Cost of ownership | **10** | Depreciation, insurance, fuel, maintenance and financing |
-| Dealer and logistics | **5** | Dealer reputation, fees, distance and transportation |
-| **Total** | **100** | |
+| Dealer and logistics | **5** | Dealer reputation, fees and transportation arrangements |
+| **Base total** | **100** | |
 
 ## Documentation
 

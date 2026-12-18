@@ -34,6 +34,8 @@ $51,555 vehicle + $998 fee + $3,093 estimated tax at 6% of vehicle price ≈ $55
 | Cost of ownership | 7.5/10 | Efficient and below 20,000 miles, some tire wear likely. |
 | Dealer and logistics | 2.5/5 | [759 reviews](https://www.cars.com/dealers/88842/alexandria-hyundai/#Reviews), conflicting fees and unknown freight. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Alexandria, VA](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Alexandria%20Hyundai%20Alexandria%20VA) takes 9 hr 10 min to 10 hr 30 min. Base 60 + 0 bonus → **60\***.
+
 ## Ownership and outstanding checks
 
 [Hyundai’s Calligraphy specifications](https://aws-sweb.hyundaiusa.com/us/en/vehicles/2026-palisade-hybrid/calligraphy) support native wireless Apple CarPlay, HUD, digital mirror and surround cameras. Verify the dash VIN against the build sheet and test these features, remote start and wireless pairing in person.

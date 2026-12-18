@@ -14,7 +14,7 @@ Black paint ranks ahead of white. Lower mileage, a clean accident history, one o
 
 ## Scoring
 
-Each category earns 0%, 25%, 50%, 75% or 100% of its weight. Add the contributions, round once with halves rounded up and use a minimum of one point.
+Each category earns 0%, 25%, 50%, 75% or 100% of its weight. Add the proximity bonus to the unrounded base total, round once with halves rounded up and keep the result between 1 and 100.
 
 | Category | Weight | What I evaluate |
 |---|---:|---|
@@ -24,8 +24,14 @@ Each category earns 0%, 25%, 50%, 75% or 100% of its weight. Add the contributio
 | Mileage and age | **15** | Total mileage, annual mileage and remaining useful life |
 | Warranty and reliability | **10** | Factory warranty, CPO, known problems and recalls |
 | Cost of ownership | **10** | Depreciation, insurance, fuel, maintenance and financing |
-| Dealer and logistics | **5** | Dealer reputation, fees, distance and transportation |
-| **Total** | **100** | |
+| Dealer and logistics | **5** | Dealer reputation, fees and transportation arrangements |
+| **Base total** | **100** | |
+
+### Proximity bonus
+
+Vehicles earn **3 extra points** when the typical one-way drive from Louisville, KY to the verified pickup dealership takes **less than 8 hours**. We use Google Maps driving estimates without live traffic. Drive time counts only in this bonus.
+
+A drive of exactly 8 hours or longer earns zero. If the pickup location or travel time is unclear, or the estimate straddles 8 hours, the score gets a star and no bonus until verified. Archived scores stay unchanged until relisting. The bonus never overrides eligibility or price limits.
 
 ## Recommendations
 

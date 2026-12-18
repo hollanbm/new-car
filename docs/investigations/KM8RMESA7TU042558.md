@@ -29,6 +29,8 @@ Use the accessible Cars.com ask of $46,859 + $497 = $47,356. Add $2,812 estimate
 | Cost of ownership | 7.5/10 | Good fuel economy offsets expected wear and depreciation. |
 | Dealer and logistics | 1.25/5 | [Glendale unrated recently](https://www.cars.com/dealers/180634/amato-hyundai-of-glendale/#Reviews), unclear stock location and unavailable direct pages. |
 
+**Proximity from Louisville, KY · 2026-12-17.** [Amato](https://www.amatoauto.com/locations/index.htm) lists two possible dealerships. Google Maps estimates [Glendale, WI](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Amato%20Hyundai%20of%20Glendale%20WI) at 5 hr 50 min to 7 hr and [Menomonee Falls, WI](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=John%20Amato%20Hyundai%20Menomonee%20Falls%20WI) at 5 hr 50 min to 7 hr 10 min. Confirm the pickup location before awarding points. Base 46.25 + 0 bonus → **46\***.
+
 ## Comparable asks and ownership
 
 On 2026-12-17, [Van Horn](https://www.cars.com/shopping/hyundai-palisade_hybrid-calligraphy_awd/) asked $47,523 at 15,006 miles and [Schomp](https://www.carfax.com/Used-Hyundai-Palisade-Denver-CO_w9602_c23487) advertised Hyundai CPO at $49,982 with 24,425 miles, two personal owners and no reported damage. Both are 2026 Hybrid Calligraphy AWD asking prices. Van Horn fees and history need confirmation. Use the lower ask as the reference, allow roughly $0.12–$0.16 per extra mile and treat Schomp as a certified upper bound.

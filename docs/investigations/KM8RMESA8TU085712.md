@@ -34,6 +34,8 @@ $59,500 vehicle + $699 fee + $3,570 estimated tax at 6% of vehicle price ≈ $63
 | Cost of ownership | 5/10 | High resale loss risk on dealer accessories offsets efficiency. |
 | Dealer and logistics | 2.5/5 | [466 reviews](https://www.cars.com/dealers/5372626/mccarthy-olathe-hyundai/#Reviews), clear fees but shipping unknown. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Olathe, KS](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=McCarthy%20Olathe%20Hyundai%20Olathe%20KS) takes 7 hr 50 min to 9 hr 10 min. The range crosses eight hours. Recheck the typical drive before awarding points. Base 60 + 0 bonus → **60\***.
+
 ## Ownership and outstanding checks
 
 [Hyundai’s Calligraphy specifications](https://aws-sweb.hyundaiusa.com/us/en/vehicles/2026-palisade-hybrid/calligraphy) support native wireless Apple CarPlay, HUD, digital mirror and surround cameras. Verify the dash VIN against the build sheet and test these features, remote start and wireless pairing in person.

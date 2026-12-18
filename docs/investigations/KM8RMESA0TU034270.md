@@ -42,6 +42,8 @@ Before proceeding, obtain an itemized cash quote, title and lien release, regist
 | Cost of ownership | 7.5/10 | Fuel savings but payment above $500. |
 | Dealer and logistics | 2.5/5 | Cars.com unrated with 81 reviews. Known fee, transport unknown. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Roswell, NM](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Roswell%20Ford%20Roswell%20NM) takes 17 hr 40 min to 21 hr 10 min. Base 61.25 + 0 bonus → **61\***.
+
 ## Changes
 
 - 2026-12-16 · Added to rankings at 61.25 → 61\* · Pass.

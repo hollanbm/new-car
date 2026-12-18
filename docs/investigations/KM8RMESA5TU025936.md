@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA5TU025936
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **60\* / 100 · Pass** · No exceptions.
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **63\* / 100 · Pass** · No exceptions.
 
 The factory equipment is an excellent match. Resolve the lien, availability, maintenance gap and safety recall before reconsidering.
 
@@ -32,6 +32,8 @@ Fair at $46,000–$47,500 assuming cleared records, with no certification premiu
 | Cost of ownership | 7.5/10 | Fuel savings and recent tires help offset depreciation. |
 | Dealer and logistics | 2.5/5 | [575 reviews](https://www.cars.com/dealers/5373372/obrien-kia-of-bloomington/#Reviews) and published fees, uncertain discount and delivery. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Bloomington, IL](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=O%27Brien%20Kia%20Bloomington%20IL) takes 4 hr 10 min to 4 hr 50 min. Base 60 + 3 bonus → **63\***.
+
 ## Comparable asks and ownership
 
 On 2026-12-17, [Van Horn](https://www.cars.com/shopping/hyundai-palisade_hybrid-calligraphy_awd/) asked $47,523 at 15,006 miles and [Schomp](https://www.carfax.com/Used-Hyundai-Palisade-Denver-CO_w9602_c23487) advertised Hyundai CPO at $49,982 with 24,425 miles, two personal owners and no reported damage. Both are 2026 Hybrid Calligraphy AWD asking prices. Van Horn fees and history need confirmation. Use the lower ask as the reference, allow roughly $0.12–$0.16 per extra mile and treat Schomp as a certified upper bound.
@@ -45,3 +47,5 @@ Payments use $25,000 down, 5% APR for 60 months and 6% estimated tax on vehicle 
 ## Change history
 
 2026-12-17 · Added at 60\* with lien and recall checks outstanding.
+
+2026-12-17 · 60\* → 63\* after adding the Louisville proximity bonus. Verdict unchanged.

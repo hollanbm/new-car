@@ -34,6 +34,8 @@ $54,999 vehicle + $225 fee + $3,300 estimated tax at 6% of vehicle price ≈ $58
 | Cost of ownership | 5/10 | High acquisition cost leaves substantial depreciation risk. |
 | Dealer and logistics | 1.25/5 | [1,149 reviews](https://www.cars.com/dealers/199825/texan-hyundai/#Reviews), travel requirement and uncertain certification charge. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Rosenberg, TX](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Texan%20Hyundai%20Rosenberg%20TX) takes 14 hr 30 min to 17 hr 20 min. Base 65 + 0 bonus → **65\***.
+
 ## Ownership and outstanding checks
 
 [Hyundai’s Calligraphy specifications](https://aws-sweb.hyundaiusa.com/us/en/vehicles/2026-palisade-hybrid/calligraphy) support native wireless Apple CarPlay, HUD, digital mirror and surround cameras. Verify the dash VIN against the build sheet and test these features, remote start and wireless pairing in person.

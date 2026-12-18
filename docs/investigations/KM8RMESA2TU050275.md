@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA2TU050275
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Negotiate · 76\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Negotiate · 79\*/100**
 
 Verify Hyundai CPO and seek prior lower price. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 
@@ -42,6 +42,9 @@ Before proceeding, obtain an itemized cash quote, title and lien release, regist
 | Cost of ownership | 7.5/10 | Fuel savings help despite financing above $500. |
 | Dealer and logistics | 3.75/5 | Cars.com 4.9 from 3,102 reviews and transparent fee. Shipping unknown. |
 
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Ballwin, MO](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Dean%20Team%20Hyundai%20Ballwin%20MO) takes 4 hr 10 min to 5 hr. Base 76.25 + 3 bonus → **79\***.
+
 ## Changes
 
 - 2026-12-16 · Added to rankings at 76.25 → 76\* · Negotiate.
+- 2026-12-17 · 76\* → 79\* after adding the Louisville proximity bonus. Verdict unchanged.

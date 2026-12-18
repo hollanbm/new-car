@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA7TU025923
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 56\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 59\*/100**
 
 Prove personal use and service at high mileage. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 
@@ -40,8 +40,11 @@ Before proceeding, obtain an itemized cash quote, title and lien release, regist
 | Mileage and age | 3.75/15 | Over 36,000 miles already on a 2026. |
 | Warranty and reliability | 5/10 | Limited remaining basic mileage and dealer certification. |
 | Cost of ownership | 7.5/10 | Lowest payment here and fuel savings, offset by resale pressure. |
-| Dealer and logistics | 2.5/5 | Conflicting locations and rebate language. |
+| Dealer and logistics | 2.5/5 | Published fee but unclear rebate eligibility and delivery terms. |
+
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Somerset, KY](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Don%20Franklin%20Somerset%20Hyundai%20KY) takes 2 hr 10 min to 2 hr 40 min. The dealer’s VIN and stock listing directs buyers to 132 Turner Street in Somerset. This takes precedence over the conflicting Columbia listing. Confirm stock before traveling. Base 56.25 + 3 bonus → **59\***.
 
 ## Changes
 
 - 2026-12-16 · Added to rankings at 56.25 → 56\* · Pass.
+- 2026-12-17 · 56\* → 59\* after adding the Louisville proximity bonus. Verdict unchanged.
