@@ -67,4 +67,6 @@ def test_real_inventory():
     for report in reports:
         assert index.count(f"]({report.name})") == 1
     home = Path("docs/index.md").read_text()
-    assert home.count("\n| **") == index.count(" · Rankings\n")
+    active, archived = home.split("## Archive")
+    assert active.count("\n| **") == index.count(" · Rankings\n")
+    assert archived.count("\n| **") == index.count(" · Archive\n")

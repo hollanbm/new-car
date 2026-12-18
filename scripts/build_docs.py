@@ -10,6 +10,7 @@ def generate(docs: Path) -> None:
     home = ["# Vehicle rankings", "", '<div class="grid cards" markdown>', ""]
     index = ["# Investigations", "", "Reports include active and archived vehicles."]
     active = []
+    archived = []
     seen = set()
     for model in sorted((docs / "models").glob("*.md")):
         link = f"models/{quote(model.name)}"
@@ -40,28 +41,28 @@ def generate(docs: Path) -> None:
                     raise ValueError(f"Incorrect report link for {vin}")
                 title = report.read_text().splitlines()[0].removeprefix("# ")
                 index.append(f"- [{title}]({report.name}) · {section}")
+            points = int(score.removesuffix("*"))
             if section == "Rankings":
-                points = int(score.removesuffix("*"))
                 if not 1 <= points <= previous:
                     raise ValueError(f"Invalid score or ranking order in {model}")
                 previous = points
                 count += 1
-                detail = detail.replace("](../", "](").replace("](#", f"]({link}#")
-                row = (
-                    f"| **{score}** | [{make} {name}]({link})<br>{trim} "
-                    f"| {price} | {offer} | {payment} | {detail} | {seller} |"
-                )
-                active.append((points, row))
+            detail = detail.replace("](../", "](").replace("](#", f"]({link}#")
+            row = (
+                f"| **{score}** | [{make} {name}]({link})<br>{trim} "
+                f"| {price} | {offer} | {payment} | {detail} | {seller} |"
+            )
+            listings = active if section == "Rankings" else archived
+            listings.append((points, row))
         home.extend([f"-   **[{model.stem}]({link})** · {count} active", ""])
     home.extend(["</div>", "", "## Active listings", ""])
+    headers = [
+        "| Score | Vehicle | Asking | Opening offer | Monthly | Findings | Listing |",
+        "|---:|---|---:|---:|---:|---|---|",
+    ]
     if active:
-        home.extend(
-            [
-                "| Score | Vehicle | Asking | Opening offer | Monthly | Findings | Listing |",
-                "|---:|---|---:|---:|---:|---|---|",
-                *(row for _, row in sorted(active, key=lambda item: -item[0])),
-            ]
-        )
+        home.extend(headers)
+        home.extend(row for _, row in sorted(active, reverse=True, key=lambda x: x[0]))
     else:
         home.append("No active listings.")
     home.extend(
@@ -76,6 +77,11 @@ def generate(docs: Path) -> None:
             ),
         ]
     )
+    if archived:
+        home.extend(["", "## Archive", "", *headers])
+        home.extend(
+            row for _, row in sorted(archived, reverse=True, key=lambda x: x[0])
+        )
     (docs / "index.md").write_text("\n".join(home) + "\n")
     (reports / "index.md").write_text("\n".join(index) + "\n")
 
