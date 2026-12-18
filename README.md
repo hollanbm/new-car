@@ -22,4 +22,4 @@ Run `pre-commit install` once per clone to enable the Git hook. Use `pre-commit 
 | `mise run docs-build` | Build the static site in `site/` |
 | `mise run docs-test` | Rebuild, check inventory and links, and test navigation in headless Chromium |
 
-Pull requests run the site checks. Successful builds on `main` publish through [GitHub Actions](https://github.com/hollanbm/new-car/actions/workflows/docs.yaml) to GitHub Pages. The repository and site are public.
+The [documentation workflow](https://github.com/hollanbm/new-car/actions/workflows/docs.yaml) runs automatically only when files under `docs/` change. Pull requests build and test the site. Pushes to `main` also publish to GitHub Pages after checks pass. For changes to the generator or Zensical configuration alone, run the workflow manually on `main` to publish. The repository and site are public.

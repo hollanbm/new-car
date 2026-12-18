@@ -162,4 +162,4 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 - Add models under `docs/models/` and reports under `docs/investigations/`. Use the exact table header above. Keep filenames and relative links case-sensitive.
 - Update `docs/methodology.md` when purchase criteria, scoring or payment assumptions change.
 - Preview with `mise run docs`. Run `mise run docs-test` before committing documentation or inventory edits.
-- The build generates `docs/index.md` and `docs/investigations/index.md`. Never edit or commit these generated pages. Successful builds on main publish to GitHub Pages.
+- The build generates `docs/index.md` and `docs/investigations/index.md`. Never edit or commit these generated pages. Only changes under `docs/` trigger automatic builds. To publish changes outside that folder, run the Documentation workflow manually on `main`.
