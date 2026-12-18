@@ -7,4 +7,4 @@ url = "https://mcp.apify.com/?tools=actors,docs,agenscrape/cars-com-scraper,apif
 
 [mcp_servers.playwright]
 command = "npx"
-args = ["@playwright/mcp@latest", "--headless"]
+args = ["@playwright/mcp@latest", "--headless", "--browser", "firefox"]
