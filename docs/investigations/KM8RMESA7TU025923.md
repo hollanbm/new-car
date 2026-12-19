@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA7TU025923
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 59\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 59*/100**
 
 Prove personal use and service at high mileage. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 
@@ -36,13 +36,13 @@ Before proceeding, obtain an itemized cash quote, title and lien release, regist
 |---|---:|---|
 | Market value | 12.5/25 | Near the upper half of adjusted asks. |
 | Vehicle history | 10/20 | Clean summary, but use and servicing unresolved. |
-| Features and configuration | 15/15 | Black Nappa with HUD and premium seating. |
+| Features and configuration | 15/15 | Equipment 12/12 (black Nappa with HUD and premium seating). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 3.75/15 | Over 36,000 miles already on a 2026. |
 | Warranty and reliability | 5/10 | Limited remaining basic mileage and dealer certification. |
 | Cost of ownership | 7.5/10 | Lowest payment here and fuel savings, offset by resale pressure. |
 | Dealer and logistics | 2.5/5 | Published fee but unclear rebate eligibility and delivery terms. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Somerset, KY](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Don%20Franklin%20Somerset%20Hyundai%20KY) takes 2 hr 10 min to 2 hr 40 min. The dealer’s VIN and stock listing directs buyers to 132 Turner Street in Somerset. This takes precedence over the conflicting Columbia listing. Confirm stock before traveling. Base 56.25 + 3 bonus → **59\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Somerset, KY](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Don%20Franklin%20Somerset%20Hyundai%20KY) takes 2 hr 10 min to 2 hr 40 min. The dealer’s VIN and stock listing directs buyers to 132 Turner Street in Somerset. This takes precedence over the conflicting Columbia listing. Confirm stock before traveling. Base 56.25 + 3 proximity = 59.25 → 59.
 
 ## Changes
 

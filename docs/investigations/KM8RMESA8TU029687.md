@@ -4,7 +4,9 @@
 
 **2026-12-17 · 48/100 · Pass · Archived.** No exceptions. [CARFAX](https://www.carfax.com/Used-Hyundai-Palisade-Topeka-KS_w9602_c4199) identifies this VIN as a buyback with a lemon title. Clean title failed. No offer, settlement or walk-away price applies.
 
-## Score
+**2026-12-18 CarPlay reassessment · 48/100.** Equipment 12/12 (preferred white with black Nappa, HUD, surround camera and Bose). Native wireless 3/3 (standard on this year and trim per factory documentation). Revised base 47.5 + 0 proximity = 47.5, rounded to 48. The table retains the archive score of 48.
+
+## Score at archival
 
 | Category | Points | Basis |
 |---|---:|---|

@@ -7,25 +7,31 @@ Scores compare vehicles on a 100-point scale. A confirmed failure of any require
 The search targets $50,000 or less with a $60,000 ceiling. Used EVs under $38,000 are preferred. Higher-priced EVs remain eligible up to the general ceiling unless a search specifies a tighter limit.
 
 - Black interior with any seat material, all-wheel drive, a head-up display and remote start
-- Native wireless Apple CarPlay on newer cars, at least wired CarPlay on older cars
+- Apple CarPlay at every model year, wired or native wireless
 - Clean title, personal use and fewer than 60,000 miles
 
 Black paint ranks ahead of white. Lower mileage, a clean accident history, one owner, manufacturer certification, a surround-view camera and a digital rearview mirror all help. Branded titles, buybacks, structural damage, major collisions and odometer discrepancies disqualify a vehicle.
 
 ## Scoring
 
-Each category earns 0%, 25%, 50%, 75% or 100% of its weight. Add the proximity bonus to the unrounded base total, round once with halves rounded up and keep the result between 1 and 100.
+Except for the feature split below, each category earns 0%, 25%, 50%, 75% or 100% of its weight. Add the proximity bonus to the unrounded base total, round once with halves rounded up and keep the result between 1 and 100.
 
 | Category | Weight | What I evaluate |
 |---|---:|---|
 | Market value | **25** | Asking price compared with equivalent vehicles |
 | Vehicle history | **20** | Accidents, title, ownership, maintenance and usage |
-| Features and configuration | **15** | Required equipment, trim, packages and colors |
+| Features and configuration | **15** | Equipment, trim, packages and colors (12) plus native wireless CarPlay (3) |
 | Mileage and age | **15** | Total mileage, annual mileage and remaining useful life |
 | Warranty and reliability | **10** | Factory warranty, CPO, known problems and recalls |
 | Cost of ownership | **10** | Depreciation, insurance, fuel, maintenance and financing |
 | Dealer and logistics | **5** | Dealer reputation, fees and transportation arrangements |
 | **Base total** | **100** | |
+
+### Equipment and CarPlay
+
+Rate equipment and configuration apart from CarPlay at 0, 3, 6, 9 or 12 points. Add 3 for native wireless CarPlay documented by a VIN equipment record, a cable-free demonstration without an adapter, or factory specifications for the verified year, trim and head unit. If wireless needs a software update, verify installation on the vehicle before awarding the points.
+
+Wired CarPlay meets the requirement and earns zero wireless points, including when paired through an aftermarket adapter. A listing that confirms CarPlay without naming the connection also qualifies and earns zero wireless points pending evidence. Unknown CarPlay support requires a starred eligibility check. Confirmed absence means Pass.
 
 ### Proximity bonus
 

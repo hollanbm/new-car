@@ -2,6 +2,8 @@
 
 [Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 39/100**
 
+**2026-12-18 CarPlay reassessment · 40/100.** Equipment 9/12 (preferred colors, incomplete HUD evidence). Native wireless 3/3 (standard on this year and trim per factory documentation). Revised base 39.5 + 0 proximity = 39.5, rounded to 40. The table retains the archive score of 39.
+
 Taxi use fails personal-use requirement. Archived as disqualified. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 
 ## Evidence and requirements
@@ -30,7 +32,7 @@ At 12,000 mi/year and $3.50/gal, 29 combined mpg costs about $1,448/year versus 
 
 Before proceeding, obtain an itemized cash quote, title and lien release, registration and auction records, dated service invoices, dash VIN and cluster photos and factory sticker. Full mileage progression, auction activity and corrosion exposure remain unverified. Check [Hyundai campaigns](https://autoservice.hyundaiusa.com/campaignhome/) including [power rear seat recall 26V160](https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V160-3716.pdf) for applicability and documented completion. Require independent structural, corrosion, tire, brake, battery and hybrid diagnostics. Reject branded titles, buybacks, structural or major damage, flood or odometer discrepancies.
 
-## Score
+## Score at archival
 
 | Category | Points | Basis |
 |---|---:|---|

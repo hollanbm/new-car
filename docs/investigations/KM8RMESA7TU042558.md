@@ -23,13 +23,13 @@ Use the accessible Cars.com ask of $46,859 + $497 = $47,356. Add $2,812 estimate
 |---|---:|---|
 | Market value | 6.25/25 | Above adjusted range even allowing for CPO. |
 | Vehicle history | 5/20 | Conflicting use reports despite clean damage summaries. |
-| Features and configuration | 15/15 | Preferred black-on-black top trim. |
+| Features and configuration | 15/15 | Equipment 12/12 (preferred black-on-black top trim). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 3.75/15 | Exceptional mileage accumulation in seven months. |
 | Warranty and reliability | 7.5/10 | Advertised manufacturer certification, enrollment unconfirmed. |
 | Cost of ownership | 7.5/10 | Good fuel economy offsets expected wear and depreciation. |
 | Dealer and logistics | 1.25/5 | [Glendale unrated recently](https://www.cars.com/dealers/180634/amato-hyundai-of-glendale/#Reviews), unclear stock location and unavailable direct pages. |
 
-**Proximity from Louisville, KY · 2026-12-17.** [Amato](https://www.amatoauto.com/locations/index.htm) lists two possible dealerships. Google Maps estimates [Glendale, WI](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Amato%20Hyundai%20of%20Glendale%20WI) at 5 hr 50 min to 7 hr and [Menomonee Falls, WI](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=John%20Amato%20Hyundai%20Menomonee%20Falls%20WI) at 5 hr 50 min to 7 hr 10 min. Confirm the pickup location before awarding points. Base 46.25 + 0 bonus → **46\***.
+**Proximity from Louisville, KY · 2026-12-17.** [Amato](https://www.amatoauto.com/locations/index.htm) lists two possible dealerships. Google Maps estimates [Glendale, WI](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Amato%20Hyundai%20of%20Glendale%20WI) at 5 hr 50 min to 7 hr and [Menomonee Falls, WI](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=John%20Amato%20Hyundai%20Menomonee%20Falls%20WI) at 5 hr 50 min to 7 hr 10 min. Confirm the pickup location before awarding points. Base 46.25 + 0 proximity = 46.25 → 46.
 
 ## Comparable asks and ownership
 

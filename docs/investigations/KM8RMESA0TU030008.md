@@ -28,13 +28,13 @@ $50,495 vehicle + $250 fee + $3,030 estimated tax at 6% of vehicle price ≈ $53
 |---|---:|---|
 | Market value | 6.25/25 | Above even the undamaged Schomp ask. |
 | Vehicle history | 10/20 | Single personal owner but scant service evidence and disputed damage. |
-| Features and configuration | 15/15 | White over black with preferred technology. |
+| Features and configuration | 15/15 | Equipment 12/12 (white over black with preferred technology). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 11.25/15 | Below 30,000 despite rapid accumulation. |
 | Warranty and reliability | 7.5/10 | Advertised CPO pending enrollment. |
 | Cost of ownership | 5/10 | Fuel savings offset by resale exposure and tire costs. |
 | Dealer and logistics | 2.5/5 | Clear dealer arithmetic, shipping and recent reputation unverified. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Albany, OR](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Hyundai%20of%20Albany%20Albany%20OR) takes 34 to 40 hr. Base 57.5 + 0 bonus → **58\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Albany, OR](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Hyundai%20of%20Albany%20Albany%20OR) takes 34 to 40 hr. Base 57.5 + 0 proximity = 57.5 → 58.
 
 ## Ownership and outstanding checks
 

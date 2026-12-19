@@ -28,13 +28,13 @@ $51,555 vehicle + $998 fee + $3,093 estimated tax at 6% of vehicle price ≈ $55
 |---|---:|---|
 | Market value | 6.25/25 | Above adjusted CPO range. |
 | Vehicle history | 10/20 | Favorable summary only, no maintenance chronology. |
-| Features and configuration | 15/15 | Black on black with sticker-backed equipment. |
+| Features and configuration | 15/15 | Equipment 12/12 (black on black with sticker-backed equipment). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 11.25/15 | Under 20,000, annual rate unknown. |
 | Warranty and reliability | 7.5/10 | VIN-specific CPO sticker pending enrollment check. |
 | Cost of ownership | 7.5/10 | Efficient and below 20,000 miles, some tire wear likely. |
 | Dealer and logistics | 2.5/5 | [759 reviews](https://www.cars.com/dealers/88842/alexandria-hyundai/#Reviews), conflicting fees and unknown freight. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Alexandria, VA](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Alexandria%20Hyundai%20Alexandria%20VA) takes 9 hr 10 min to 10 hr 30 min. Base 60 + 0 bonus → **60\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Alexandria, VA](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Alexandria%20Hyundai%20Alexandria%20VA) takes 9 hr 10 min to 10 hr 30 min. Base 60 + 0 proximity = 60 points.
 
 ## Ownership and outstanding checks
 

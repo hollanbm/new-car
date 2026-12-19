@@ -1,6 +1,6 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA0TU034270
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 61\*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Pass · 61*/100**
 
 Seek $4,379 cut and verify service. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 
@@ -36,13 +36,13 @@ Before proceeding, obtain an itemized cash quote, title and lien release, regist
 |---|---:|---|
 | Market value | 6.25/25 | Above close mileage matches. |
 | Vehicle history | 15/20 | Clean personal summary with missing owner and service detail. |
-| Features and configuration | 15/15 | Preferred black combination and Calligraphy equipment. |
+| Features and configuration | 15/15 | Equipment 12/12 (preferred black combination and Calligraphy equipment). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 7.5/15 | Typical annual mileage assuming a year of use. |
 | Warranty and reliability | 7.5/10 | Likely substantial remaining coverage, first-year uncertainty. |
 | Cost of ownership | 7.5/10 | Fuel savings but payment above $500. |
 | Dealer and logistics | 2.5/5 | Cars.com unrated with 81 reviews. Known fee, transport unknown. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Roswell, NM](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Roswell%20Ford%20Roswell%20NM) takes 17 hr 40 min to 21 hr 10 min. Base 61.25 + 0 bonus → **61\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Roswell, NM](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Roswell%20Ford%20Roswell%20NM) takes 17 hr 40 min to 21 hr 10 min. Base 61.25 + 0 proximity = 61.25 → 61.
 
 ## Changes
 

@@ -2,6 +2,8 @@
 
 [G80 inventory](../models/G80.md) · Last checked 2026-12-17 · **Pass · 46*/100**
 
+**2026-12-18 CarPlay reassessment · 44/100.** Equipment 9/12 (strong seating and HUD, remote start unproven). Native wireless 0/3 (wired CarPlay documented). Revised base 44 + 0 proximity = 44, rounded to 44. The table retains the archive score of 46.
+
 **69,282 miles fails the under-60,000 requirement.** No mileage exception. The VIN also has an open fire-risk recall. No opening offer, settlement target or walk-away price because no discount resolves the mileage failure.
 
 ## Recall and warranty
@@ -28,7 +30,7 @@ At 17/24 mpg city/highway, assume 19 mpg and $4 premium for about $2,526 per 12,
 
 [Google Maps](https://www.google.com/maps/dir/Louisville,+KY/1445+Iowa+1,+Iowa+City,+IA+52246/) on 2026-12-17 showed a typical 7 h 10 min–8 h 10 min via I-74, 482 miles from Louisville, KY to McGrath Toyota, 1445 Iowa 1, Iowa City, IA 52246. Scheduled departure spans eight hours. **+0 provisional**, recheck pickup and typical duration if relisted.
 
-## Score
+## Score at archival
 
 | Category | Points | Basis |
 |---|---:|---|

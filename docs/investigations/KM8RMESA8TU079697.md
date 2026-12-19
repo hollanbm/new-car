@@ -28,13 +28,13 @@ $54,999 vehicle + $225 fee + $3,300 estimated tax at 6% of vehicle price ≈ $58
 |---|---:|---|
 | Market value | 6.25/25 | Above low-mileage alternatives. |
 | Vehicle history | 15/20 | Positive personal-use summary and one-owner claim, full history pending. |
-| Features and configuration | 15/15 | White over black with sticker-backed equipment. |
+| Features and configuration | 15/15 | Equipment 12/12 (white over black with sticker-backed equipment). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 15/15 | Nearly new mileage. |
 | Warranty and reliability | 7.5/10 | CPO sticker supports coverage pending enrollment. |
 | Cost of ownership | 5/10 | High acquisition cost leaves substantial depreciation risk. |
 | Dealer and logistics | 1.25/5 | [1,149 reviews](https://www.cars.com/dealers/199825/texan-hyundai/#Reviews), travel requirement and uncertain certification charge. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Rosenberg, TX](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Texan%20Hyundai%20Rosenberg%20TX) takes 14 hr 30 min to 17 hr 20 min. Base 65 + 0 bonus → **65\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Rosenberg, TX](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Texan%20Hyundai%20Rosenberg%20TX) takes 14 hr 30 min to 17 hr 20 min. Base 65 + 0 proximity = 65 points.
 
 ## Ownership and outstanding checks
 

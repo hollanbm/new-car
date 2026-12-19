@@ -1,6 +1,6 @@
 # 2024 Palisade Calligraphy AWD · KM8R7DGEXRU720791
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **Pass · 63*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **Pass · 60*/100**
 
 Establish damage severity and recall repair. Keep active for comparison. No commitment at the current terms.
 
@@ -42,13 +42,14 @@ $34,042 + $286.05 dealer charges + $2,042.52 estimated tax at 6% of asking = **$
 |---|---:|---|
 | Market value | 12.5/25 | Within range only after satisfactory repairs |
 | Vehicle history | 5/20 | Unresolved collision or damage flag |
-| Features and configuration | 15/15 | White over black with premium driver aids |
+| Features and configuration | 12/15 | Equipment 12/12 (white over black with premium driver aids). Native wireless 0/3 (wired CarPlay documented). |
 | Mileage and age | 15/15 | Exceptionally low use for model year |
 | Warranty and reliability | 5/10 | Basic miles available but open recall |
 | Cost of ownership | 5/10 | Low payment, uncertain repair costs |
 | Dealer and logistics | 2.5/5 | Incentive assumptions and incomplete fee disclosure |
-| **Total** | **63*/100** | 60 + 3 = 63, rounded to 63 · Pass |
+| **Total** | **60*/100** | 57 + 3 proximity = 60 → 60 · Pass |
 
 ## Change history
 
 - 2026-12-17 — Added to Rankings at 63*. Establish damage severity and recall repair.
+- 2026-12-18 · CarPlay reassessment moved the score from 63 to 60* · Pass.

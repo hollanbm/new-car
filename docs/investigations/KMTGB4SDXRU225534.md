@@ -2,6 +2,8 @@
 
 [G80 inventory](../models/G80.md) · Last checked 2026-12-17 · **Pass · 45*/100**
 
+**2026-12-18 CarPlay reassessment · 44/100.** Equipment 6/12 (good driver aids and seating, with uncertain HUD and a gray exterior). Native wireless 0/3 (CarPlay listed, wireless software installation unverified). Revised base 43.5 + 0 proximity = 43.5, rounded to 44. The table retains the archive score of 45.
+
 Rental history fails the personal-use requirement. No exceptions. Neither the price nor equipment can offset that history, so there is no opening offer, settlement target or acceptable purchase price.
 
 ## Listing and equipment
@@ -28,7 +30,7 @@ At 17/25 mpg city/highway, assume 20 mpg and $4 premium for $2,400 per 12,000 mi
 
 [Google Maps](https://www.google.com/maps/dir/Louisville,+KY/6825+Redwood+St,+Las+Vegas,+NV+89118/) on 2026-12-17 gave a typical 26–31 hours via I-40 W from Louisville, KY to ABC Hyundai, 6825 Redwood St, Las Vegas, NV 89118. Scheduled departure, 1,874 miles, **+0**.
 
-## Score
+## Score at archival
 
 | Category | Points | Basis |
 |---|---:|---|

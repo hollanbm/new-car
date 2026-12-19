@@ -70,7 +70,7 @@ When updating the rankings, sort the table by highest score first
 
 - Search nationwide. Apply the Requirements below by default. Only apply exceptions explicitly requested for that search. Record exceptions in the vehicle note.
 - Target $50,000 or less with a $60,000 purchase ceiling. Apply any tighter search limit before scoring. Keep asking price and out-the-door cost separate.
-- For newer vehicles, require native wireless Apple CarPlay. Verify any required software update on the actual vehicle. For older vehicles, verify at least wired CarPlay.
+- Require Apple CarPlay at every model year. Wired or native wireless operation satisfies the requirement. Confirmed absence means Pass. Unknown CarPlay support requires a starred eligibility check.
 - Use these search profiles when relevant. A target model or trim alone never proves eligibility.
 
 | Search | Target |
@@ -84,7 +84,7 @@ When updating the rankings, sort the table by highest score first
 ### Requirements
 
 1. Black interior
-2. Apple Carplay
+2. Apple CarPlay (wired or native wireless)
 3. Head-up display (HUD)
 4. All Wheel Drive (AWD)
 5. Clean title
@@ -125,8 +125,9 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 
 ### Ranking decisions
 
-- Score every vehicle in the category order below. Award 0%, 25%, 50%, 75% or 100% of each weight for poor, below average, typical, above average or exceptional results against comparable vehicles.
+- Score every vehicle in the category order below. Except for the feature split below, award 0%, 25%, 50%, 75% or 100% of each weight for poor, below average, typical, above average or exceptional results against comparable vehicles.
 - Explain each award using available evidence. For gaps, state conservative assumptions and the evidence needed to revise them. Avoid penalizing the same issue twice. Add the proximity bonus to the unrounded category total, round once to the nearest integer (half up) and clamp to 1–100.
+- Within the 15 feature points, award 0, 3, 6, 9 or 12 for equipment and configuration excluding CarPlay, then add 3 for documented native wireless CarPlay. A VIN equipment record, a cable-free demonstration without an adapter, or factory documentation for the verified year, trim and head unit qualifies. Verify installation on the actual vehicle when an update is required. Wired-only, adapter-only and unspecified connections earn 0 wireless points. A listing documenting CarPlay without a connection type meets the requirement. Show both components in each assessment.
 - For every model, add 3 points for a typical one-way drive under 8 hours from Louisville, KY to the vehicle’s verified pickup dealership. Use Google Maps driving directions without live traffic. Record the destination, dated route link, estimated duration, bonus and score calculation in the report. Count drive time only here.
 - Award 0 bonus points at 8 hours or more. If the pickup location or typical time is unknown, or the estimate spans 8 hours, award 0 provisionally, star the score and identify the missing check. Recheck on refresh or relocation. Keep archived scores until relisting. Eligibility and price limits still apply.
 - Rate the deal separately against adjusted comparable prices as exceptional, good, fair or overpriced. A high vehicle score cannot justify paying above the walk-away maximum.
@@ -151,7 +152,7 @@ Calculate the monthly payment assuming a 25k downpayment and 6% sales tax, over 
 |---|---:|---|
 | Market value | **25** | Asking price compared with equivalent vehicles |
 | Vehicle history | **20** | Accidents, title, ownership, maintenance and usage |
-| Features and configuration | **15** | Required equipment, trim, packages and colors |
+| Features and configuration | **15** | Equipment, trim, packages and colors (12) plus native wireless CarPlay (3) |
 | Mileage and age | **15** | Total mileage, annual mileage and remaining useful life |
 | Warranty and reliability | **10** | Factory warranty, CPO, known problems and recalls |
 | Cost of ownership | **10** | Depreciation, insurance, fuel, maintenance and financing |

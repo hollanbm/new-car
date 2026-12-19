@@ -26,13 +26,13 @@ Fair at $46,000–$47,500 assuming cleared records, with no certification premiu
 |---|---:|---|
 | Market value | 12.5/25 | Fair but only $411 below Van Horn. |
 | Vehicle history | 10/20 | No damage reported, offset by title timing and service gap. |
-| Features and configuration | 15/15 | Factory-confirmed black-on-black and preferred equipment. |
+| Features and configuration | 15/15 | Equipment 12/12 (factory-confirmed black-on-black and preferred equipment). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 7.5/15 | Under 30,000 but roughly 21,000 annualized since October 2025. |
 | Warranty and reliability | 5/10 | Basic coverage likely remains but safety repair outstanding. |
 | Cost of ownership | 7.5/10 | Fuel savings and recent tires help offset depreciation. |
 | Dealer and logistics | 2.5/5 | [575 reviews](https://www.cars.com/dealers/5373372/obrien-kia-of-bloomington/#Reviews) and published fees, uncertain discount and delivery. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Bloomington, IL](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=O%27Brien%20Kia%20Bloomington%20IL) takes 4 hr 10 min to 4 hr 50 min. Base 60 + 3 bonus → **63\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Bloomington, IL](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=O%27Brien%20Kia%20Bloomington%20IL) takes 4 hr 10 min to 4 hr 50 min. Base 60 + 3 proximity = 63 points.
 
 ## Comparable asks and ownership
 

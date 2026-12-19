@@ -28,13 +28,13 @@ $59,500 vehicle + $699 fee + $3,570 estimated tax at 6% of vehicle price ≈ $63
 |---|---:|---|
 | Market value | 0/25 | Nearly $7,000 above a similarly equipped low-mileage alternative. |
 | Vehicle history | 15/20 | Two favorable damage summaries and several services, chronology incomplete. |
-| Features and configuration | 15/15 | Black on black with desired cameras and technology. |
+| Features and configuration | 15/15 | Equipment 12/12 (black on black with desired cameras and technology). Native wireless 3/3 (standard on this year and trim per factory documentation). |
 | Mileage and age | 15/15 | Under 5,000 even at the highest reading. |
 | Warranty and reliability | 7.5/10 | CPO sticker pending enrollment and modification checks. |
 | Cost of ownership | 5/10 | High resale loss risk on dealer accessories offsets efficiency. |
 | Dealer and logistics | 2.5/5 | [466 reviews](https://www.cars.com/dealers/5372626/mccarthy-olathe-hyundai/#Reviews), clear fees but shipping unknown. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Olathe, KS](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=McCarthy%20Olathe%20Hyundai%20Olathe%20KS) takes 7 hr 50 min to 9 hr 10 min. The range crosses eight hours. Recheck the typical drive before awarding points. Base 60 + 0 bonus → **60\***.
+**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Olathe, KS](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=McCarthy%20Olathe%20Hyundai%20Olathe%20KS) takes 7 hr 50 min to 9 hr 10 min. The range crosses eight hours. Recheck the typical drive before awarding points. Base 60 + 0 proximity = 60 points.
 
 ## Ownership and outstanding checks
 

@@ -2,13 +2,15 @@
 
 [Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **Pass · 49/100**
 
-Archived · Over 60,000 mi and wired-only CarPlay. No exceptions to the under-$38,000 Night AWD search. No buying tasks remain.
+**2026-12-18 CarPlay reassessment · 57/100.** Equipment 12/12 (preferred exterior and black interior, HUD, surround view and ventilated seating). Native wireless 0/3 (wired CarPlay documented). Revised base 57 + 0 proximity = 57, rounded to 57. The table retains the archive score of 49.
+
+Archived · Over 60,000 mi. No exceptions to the under-$38,000 Night AWD search. No buying tasks remain.
 
 ## Requirements and history
 
 [Hyundai of Central Florida](https://www.hyundaicfl.com/inventory/certified-used-2024-hyundai-palisade-calligraphy-night-edition-awd-4d-sport-utility-km8r7dgexru706390/) and [Cars.com with AutoCheck](https://www.cars.com/vehicledetail/11fef3e6-4010-457b-af71-db2b366121e6/) advertise the same VIN and stock 706390. Both ads list 65,588 mi. Confirm availability before travel. Black interior, AWD and remote start met per listings. HUD met per [US trim guide](https://autocatalogarchive.com/wp-content/uploads/2023/09/Hyundai-Palisade-2024-USA.pdf). Clean title met per AutoCheck, which shows one owner and no reported accidents, damage or open recalls.
 
-**Native wireless CarPlay fails.** The dealer equipment list specifies microfiber suede despite leather advertising. [Night trim coverage](https://www.autoblog.com/features/2024-hyundai-palisade-adds-calligraphy-night-edition) corroborates this. The [road test](https://www.cars.com/research/hyundai-palisade-2024/) confirms wired CarPlay only. No VIN-specific wireless upgrade was established.
+**Wired CarPlay meets the requirement.** The dealer equipment list specifies microfiber suede despite leather advertising. [Night trim coverage](https://www.autoblog.com/features/2024-hyundai-palisade-adds-calligraphy-night-edition) corroborates this. The [road test](https://www.cars.com/research/hyundai-palisade-2024/) confirms wired CarPlay only. No VIN-specific wireless upgrade was established.
 
 Hyper White with dark wheels and grille in the dealer photo. Personal use met per AutoCheck. Mileage fails. The [Hyundai CPO sticker](https://www.hyundaicfl.com/dealer-inspire-inventory/window-stickers/hyundai/?vin=KM8R7DGEXRU706390) shows 65,918 mi, 330 above both ads. Reconcile dated readings before inferring a rollback. The sticker supports the digital mirror, surround view, Highway Driving Assist and two ventilated rows. Full AutoCheck and CARFAX timelines were inaccessible.
 
@@ -16,7 +18,7 @@ Hyper White with dark wheels and grille in the dealer photo. Personal use met pe
 
 Comparable 2024 asking prices checked 2026-12-17 include [Libertyville CPO](https://www.truecar.com/used-cars-for-sale/listings/hyundai/palisade/year-2024/location-walled-lake-mi/?certifiedPreOwned%5B%5D=true) at $32,245 with 53,770 mi and [Koons CPO](https://www.truecar.com/used-cars-for-sale/listings/hyundai/palisade/location-centreville-va/?trim=calligraphy-night-edition) at $35,823 with 55,993 mi. Both are clean one-owner Night listings. Give more weight to the lower ask. These are advertised prices, with final fees and sale prices unknown.
 
-Use the dealer’s $30,500 including reconditioning and [no dealer fees](https://www.hyundaicfl.com/no-dealer-fees/). Cars.com dropped to $29,900 on December 17. At that price the estimate falls to $31,694 and $126/month. Fair at the dealer price against $30,000–$32,500 after deducting roughly $2,000 for extra miles and expired basic coverage. Hypothetical opening $28,500, target $29,250, ceiling $29,900 if the advertised cut holds. These market benchmarks include mandatory dealer charges before government costs. **No actionable opening offer, settlement or maximum** because a discount cannot fix the failed requirements.
+Use the dealer’s $30,500 including reconditioning and [no dealer fees](https://www.hyundaicfl.com/no-dealer-fees/). Cars.com dropped to $29,900 on December 17. At that price the estimate falls to $31,694 and $126/month. Fair at the dealer price against $30,000–$32,500 after deducting roughly $2,000 for extra miles and expired basic coverage. Hypothetical opening $28,500, target $29,250, ceiling $29,900 if the advertised cut holds. These market benchmarks include mandatory dealer charges before government costs. **No actionable opening offer, settlement or maximum** because the mileage exceeds the limit.
 
 Estimated out the door at asking price is $30,500 + $1,830 tax = $32,330. At 6% tax on the advertised vehicle price, $25,000 down, 5% APR and 60 months, payment is **$138/month**, $112 below $250 and $362 below $500. Excludes transport, title, registration, undisclosed extras and any additional fee tax. No incentives assumed.
 

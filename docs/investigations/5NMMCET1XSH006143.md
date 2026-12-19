@@ -1,6 +1,6 @@
 # 2025 Genesis Electrified GV70 Prestige AWD · 5NMMCET1XSH006143
 
-[GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Pass · 63*/100**
+[GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Pass · 64*/100**
 
 [Genesis of Milwaukee](https://www.genesismilwaukee.com/inventory/certified-used-2025-genesis-electrified-gv70-prestige-awd-4d-sport-utility-5nmmcet1xsh006143/) lists PW1356 at $49,353 plus $499 service fee, **$49,852 before government charges**. The price fits the $50,000 target but exceeds the estimated fair range. CARFAX supports personal use. Keep active as a Pass at this price.
 
@@ -28,7 +28,7 @@ The seller advertises Genesis CPO. Obtain enrollment, signed 191-point inspectio
 
 **Overpriced.** [CARFAX 2025 Prestige listings](https://www.carfax.com/Used-2025-Genesis-GV70-Prestige_x54240) checked 2026-12-17 show Littleton certified electric AWD examples ending 003939 at $43,789 with 27,396 miles and 005564 at $45,699 with 24,466 miles, fees included. Both report one personal owner and no damage. Add about $150 per 1,000 fewer miles ($1,172 and $732) for comparable certification. Estimated fair range **$44,500–$47,000** including dealer fees before government charges. Asking prices only. The ask is $2,852 above the high end.
 
-Only after confirming CPO enrollment, title, service records, battery, charging, wireless operation and independent inspection, open at **$43,500**, target **$45,000** and walk above **$46,500** including the service fee before government charges. The opening is close to the cheaper Littleton ask, the target reflects its mileage adjustment and the maximum tracks the adjusted white example ending 005564. Require at least $3,352 off the current total.
+Only after confirming CPO enrollment, title, service records, battery, charging and independent inspection, open at **$43,500**, target **$45,000** and walk above **$46,500** including the service fee before government charges. The opening is close to the cheaper Littleton ask, the target reflects its mileage adjustment and the maximum tracks the adjusted white example ending 005564. Require at least $3,352 off the current total.
 
 $49,353 + $499 + $2,961.18 assumed tax on the vehicle = **$52,813.18 estimated out the door**. No incentives assumed. Excludes delivery, title, registration, tax on fees and any undisclosed extras. Confirm cash price and mandatory charges in writing. At $25,000 down, 5% APR and 60 months, $27,813.18 financed means **$525/month**, above both $250 and $500 scenarios ($38,248 and $51,495 out the door).
 
@@ -40,15 +40,16 @@ $49,353 + $499 + $2,961.18 assumed tax on the vehicle = **$52,813.18 estimated o
 |---|---:|---|
 | Market value | 6.25/25 | Above adjusted certified peers |
 | Vehicle history | 15/20 | One documented personal lease and clean title history, but only resale service logged |
-| Features and configuration | 11.25/15 | Preferred color combination and documented Prestige equipment, wireless pending |
+| Features and configuration | 12/15 | Equipment 12/12 (white exterior, black cabin and documented Prestige equipment). Native wireless 0/3 (CarPlay listed, wireless software installation unverified). |
 | Mileage and age | 11.25/15 | Recent model with fewer miles than both peers |
 | Warranty and reliability | 7.5/10 | Advertised manufacturer certification and no open campaigns, battery health unknown |
 | Cost of ownership | 5/10 | Low home energy costs offset by resale and equipment costs |
 | Dealer and logistics | 3.75/5 | Cars.com shows 4.7 rating and dealer discloses service fee, shipping unknown |
-| **Total** | **63*/100** | 60 + 3 = 63 · Pass |
+| **Total** | **64*/100** | 60.75 + 3 proximity = 63.75 → 64 · Pass |
 
 ## Change history
 
 - 2026-12-17 — Added directly to Archive for non-personal use and price. Star flags wireless, CPO, battery and history checks if revisited.
 - 2026-12-17 — Full CARFAX changed non-personal classification to personal lease. History 10 → 15, total 58* → 63*. Removed the use discount. Remains archived for price alone.
 - 2026-12-17 — Restored to Rankings when the $38,000 EV preference was clarified. No price or score change. Conditional opening added.
+- 2026-12-18 · CarPlay reassessment moved the score from 63 to 64* · Pass.

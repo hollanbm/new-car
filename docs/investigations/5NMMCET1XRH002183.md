@@ -2,6 +2,8 @@
 
 [GV70 inventory](../models/GV70.md) · Last checked 2026-12-17 · **Sold · Archived at 78/100**
 
+**2026-12-18 CarPlay reassessment · 75/100.** Equipment 12/12 (preferred black combination with HUD). Native wireless 0/3 (CarPlay listed, wireless software installation unverified). Revised base 74.5 + 0 proximity = 74.5, rounded to 75. The table retains the archive score of 78.
+
 The user reported that the vehicle sold the morning of 2026-12-17. The dealer page returned HTTP 403, so independent confirmation and the final sale price remain unavailable. The 2026-12-16 assessment below is historical. No offer is active.
 
 ## Prior recommendation
@@ -30,7 +32,7 @@ $38,500 vehicle + $998 disclosed charges + $2,310 estimated tax at 6% of vehicle
 
 Before any reconsideration obtain title, lien release, full history, service receipts, dated cluster and VIN photos, build sheet and itemized quote. Match dash and door VINs and demonstrate equipment. Check [recalls](https://www.nhtsa.gov/recalls?vin=5NMMCET1XRH002183) and obtain completion receipts. Get an insurance quote and independent inspection for structural repairs, flood traces, underside corrosion, brakes and uneven wear. Reject major damage, brands, buybacks or odometer discrepancies.
 
-## Score
+## Score at archival
 
 | Category | Points | Basis |
 |---|---:|---|
