@@ -2,7 +2,7 @@
 
 ## Rankings
 
-No eligible listings in the December 18 review.
+On 2026-12-19 the [nationwide Calligraphy AWD search](https://www.cargurus.com/Cars/t-Used-Hyundai-IONIQ-9-Performance-Calligraphy-AWD-t114648) and [Black Ink search](https://www.cargurus.com/Cars/t-Used-Hyundai-IONIQ-9-Performance-Calligraphy-Black-Ink-AWD-t122773) yielded no verified black-interior example below $45,000 with fewer than 60,000 miles. Lower-priced SE and SEL results were excluded.
 
 ## Archive
 
