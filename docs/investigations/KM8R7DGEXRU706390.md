@@ -2,13 +2,13 @@
 
 [Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **Pass · 49/100**
 
-Archived for over 60,000 mi and microsuede. No exceptions to the under-$38,000 Night AWD search. No buying tasks remain.
+Archived · Over 60,000 mi and wired-only CarPlay. No exceptions to the under-$38,000 Night AWD search. No buying tasks remain.
 
 ## Requirements and history
 
 [Hyundai of Central Florida](https://www.hyundaicfl.com/inventory/certified-used-2024-hyundai-palisade-calligraphy-night-edition-awd-4d-sport-utility-km8r7dgexru706390/) and [Cars.com with AutoCheck](https://www.cars.com/vehicledetail/11fef3e6-4010-457b-af71-db2b366121e6/) advertise the same VIN and stock 706390. Both ads list 65,588 mi. Confirm availability before travel. Black interior, AWD and remote start met per listings. HUD met per [US trim guide](https://autocatalogarchive.com/wp-content/uploads/2023/09/Hyundai-Palisade-2024-USA.pdf). Clean title met per AutoCheck, which shows one owner and no reported accidents, damage or open recalls.
 
-**Leather and native wireless CarPlay fail.** The dealer equipment list specifies microfiber suede despite leather advertising. [Night trim coverage](https://www.autoblog.com/features/2024-hyundai-palisade-adds-calligraphy-night-edition) corroborates this. The [road test](https://www.cars.com/research/hyundai-palisade-2024/) confirms wired CarPlay only. No VIN-specific wireless upgrade was established.
+**Native wireless CarPlay fails.** The dealer equipment list specifies microfiber suede despite leather advertising. [Night trim coverage](https://www.autoblog.com/features/2024-hyundai-palisade-adds-calligraphy-night-edition) corroborates this. The [road test](https://www.cars.com/research/hyundai-palisade-2024/) confirms wired CarPlay only. No VIN-specific wireless upgrade was established.
 
 Hyper White with dark wheels and grille in the dealer photo. Personal use met per AutoCheck. Mileage fails. The [Hyundai CPO sticker](https://www.hyundaicfl.com/dealer-inspire-inventory/window-stickers/hyundai/?vin=KM8R7DGEXRU706390) shows 65,918 mi, 330 above both ads. Reconcile dated readings before inferring a rollback. The sticker supports the digital mirror, surround view, Highway Driving Assist and two ventilated rows. Full AutoCheck and CARFAX timelines were inaccessible.
 
@@ -26,7 +26,7 @@ Hyundai CPO advertised. Verify the 173-point inspection, enrollment, $50 deducti
 
 Before reconsideration, request an itemized quote, VIN and odometer photos, equipment demonstration, build sheet, clear title, lien release and complete service and auction history. Check mileage progression, [recall completion](https://www.nhtsa.gov/recalls?vin=KM8R7DGEXRU706390) and prior registrations. Have an independent shop inspect for flood or structural repairs, corrosion, oil leaks, AWD faults, brake wear and uneven 20-inch tires.
 
-## Score
+## Score at archival
 
 | Category | Points | Basis |
 |---|---:|---|
@@ -43,3 +43,5 @@ Before reconsideration, request an itemized quote, VIN and odometer photos, equi
 ## Changes
 
 - 2026-12-17 · Added directly to archive at 49 · Pass.
+
+- 2026-12-18 · Black microsuede meets the revised interior requirement. HUD and premium equipment earn 7.5/15 for configuration with wired-only CarPlay. With the original zero proximity bonus, the revised assessment is 52.5 → 53 points. [TrueCar](https://www.truecar.com/used-cars-for-sale/listings/hyundai/palisade/year-2024/location-mount-dora-fl/) lists 66,017 miles. Both published mileages exceed the limit. The archive retains the original score.

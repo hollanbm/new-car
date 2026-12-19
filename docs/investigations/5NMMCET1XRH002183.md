@@ -12,7 +12,7 @@ Verify wireless CarPlay and CPO, cut $1,499 minimum. No deposit pending all chec
 
 Cars.com exterior thumbnail is consistent with the advertised dark finish. No VIN plate verified in photos. The AutoCheck link opened its homepage without a full report.
 
-[Cars.com and AutoCheck summary](https://www.cars.com/vehicledetail/bbf88335-c2ba-416e-9cb2-7cb79f34c116/) and [Chantilly](https://www.genesisofchantilly.com/auto/preowned-2024-genesis-electrified-gv70-advanced/127577785/) match VIN and 30,197 mi. Listing stock 20210P. Advertised when checked. Black interior, AWD, remote start and mileage requirements met per listing and expanded features. Vik Black exterior. Leather and HUD met. Despite the Advanced headline, the [factory sticker](https://www.genesis.com/us/en/services/windowsticker?VIN=5NMMCET1XRH002183&vehicleModel=ELECTRIFIED_GV70) and seller notes establish Prestige. Black Nappa, surround view, Lexicon, highway assistance and ventilated seats support full configuration points. Original MSRP $75,560. CarPlay listed. Native wireless operation unknown. Require [software version](https://update.genesis.com/US/EN/updateNoticeView/YCwmp8) and a cable-free pairing demonstration without an adapter. Digital mirror unverified.
+[Cars.com and AutoCheck summary](https://www.cars.com/vehicledetail/bbf88335-c2ba-416e-9cb2-7cb79f34c116/) and [Chantilly](https://www.genesisofchantilly.com/auto/preowned-2024-genesis-electrified-gv70-advanced/127577785/) match VIN and 30,197 mi. Listing stock 20210P. Advertised when checked. Black interior, AWD, remote start and mileage requirements met per listing and expanded features. Vik Black exterior. HUD met. Despite the Advanced headline, the [factory sticker](https://www.genesis.com/us/en/services/windowsticker?VIN=5NMMCET1XRH002183&vehicleModel=ELECTRIFIED_GV70) and seller notes establish Prestige. Black Nappa, surround view, Lexicon, highway assistance and ventilated seats support full configuration points. Original MSRP $75,560. CarPlay listed. Native wireless operation unknown. Require [software version](https://update.genesis.com/US/EN/updateNoticeView/YCwmp8) and a cable-free pairing demonstration without an adapter. Digital mirror unverified.
 
 Clean title and personal use met. One owner, no reported damage or open recalls. Full service file outstanding. Full event chronology unavailable. Service intervals, odometer progression, prior locations, corrosion exposure and auction activity remain unverified. Genesis Certified advertised with 191-point inspection and $50 deductible. Up to 44,803 mi left on limited coverage if enrolled.
 
@@ -36,7 +36,7 @@ Before any reconsideration obtain title, lien release, full history, service rec
 |---|---:|---|
 | Market value | 18.75/25 | Below both identified Prestige asks with advertised certification, still above budget. |
 | Vehicle history | 15/20 | Clean title and personal use met. One owner, no reported damage or open recalls. |
-| Features and configuration | 15/15 | Preferred black combination with leather and HUD. |
+| Features and configuration | 15/15 | Preferred black combination with HUD. |
 | Mileage and age | 11.25/15 | 30,197 mi, roughly 10,066/year assuming 3 years. Favorable use for age. |
 | Warranty and reliability | 7.5/10 | Genesis Certified advertised with 191-point inspection and $50 deductible. |
 | Cost of ownership | 7.5/10 | Home energy savings and CPO repair protection outweigh tire costs. |

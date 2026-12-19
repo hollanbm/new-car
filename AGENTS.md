@@ -84,14 +84,13 @@ When updating the rankings, sort the table by highest score first
 ### Requirements
 
 1. Black interior
-2. Leather Seats
-3. Apple Carplay
-4. Head-up display (HUD)
-5. All Wheel Drive (AWD)
-6. Clean title
-7. Personal Use Vehicle
-8. Remote start
-9. Mileage < 60000
+2. Apple Carplay
+3. Head-up display (HUD)
+4. All Wheel Drive (AWD)
+5. Clean title
+6. Personal Use Vehicle
+7. Remote start
+8. Mileage < 60000
 
 ### Strong Preferences
 

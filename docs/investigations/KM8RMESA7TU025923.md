@@ -12,7 +12,7 @@ Kentucky · stock TU025923. The dealer itemizes a $589 documentation charge afte
 
 Clean title met per TrueCar, one owner and no reported accidents. Personal use unknown. A CARFAX one-owner badge does not establish use. The full report returned 403. Obtain registration class, dated service invoices and odometer progression. High mileage alone cannot establish commercial use.
 
-Black interior, leather, AWD, remote start and mileage below 60,000 met per listings. Abyss Black Pearl exterior. Dealer lists black Nappa, HUD, heated and ventilated first and second rows and 21-inch wheels. Black exterior photo consistent. [Hyundai Calligraphy specifications](https://aws-sweb.hyundaiusa.com/us/en/vehicles/2026-palisade-hybrid/calligraphy) support HUD and native wireless CarPlay as standard. Wireless CarPlay met by factory specification, actual pairing untested. Verify digital mirror, surround cameras and cable-free operation. No readable VIN plate or original sticker matched independently.
+Black interior, AWD, remote start and mileage below 60,000 met per listings. Abyss Black Pearl exterior. Dealer lists black Nappa, HUD, heated and ventilated first and second rows and 21-inch wheels. Black exterior photo consistent. [Hyundai Calligraphy specifications](https://aws-sweb.hyundaiusa.com/us/en/vehicles/2026-palisade-hybrid/calligraphy) support HUD and native wireless CarPlay as standard. Wireless CarPlay met by factory specification, actual pairing untested. Verify digital mirror, surround cameras and cable-free operation. No readable VIN plate or original sticker matched independently.
 
 ## Price and financing
 
