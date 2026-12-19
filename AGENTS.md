@@ -68,7 +68,7 @@ When updating the rankings, sort the table by highest score first
 
 ### Search scope
 
-- Search nationwide. Apply the Requirements below by default. Only apply exceptions explicitly requested for that search. Record exceptions in the vehicle note.
+- Search only the 48 contiguous U.S. states. Check the vehicle’s physical location even when a marketplace offers nationwide delivery. Skip out-of-area results and archive existing listings confirmed outside this area. Apply the Requirements below by default. Only apply exceptions explicitly requested for that search. Record exceptions in the vehicle note.
 - Target $50,000 or less with a $60,000 purchase ceiling. Apply any tighter search limit before scoring. Keep asking price and out-the-door cost separate.
 - Require Apple CarPlay at every model year. Wired or native wireless operation satisfies the requirement. Confirmed absence means Pass. Unknown CarPlay support requires a starred eligibility check.
 - Use these search profiles when relevant. A target model or trim alone never proves eligibility.
@@ -91,6 +91,7 @@ When updating the rankings, sort the table by highest score first
 6. Personal Use Vehicle
 7. Remote start
 8. Mileage < 60000
+9. Vehicle located in one of the 48 contiguous U.S. states
 
 ### Strong Preferences
 

@@ -2,7 +2,7 @@
 
 [Palisade inventory](../models/Palisade.md) · Last checked 2026-12-19 · **Pass · 64*/100**
 
-Verify price, stock photos and ocean freight. Keep for comparison pending stronger evidence.
+Archived because the vehicle is in Waipahu, Hawaii. No offer recommended.
 
 ## Requirements and evidence
 
@@ -12,6 +12,7 @@ Verify price, stock photos and ocean freight. Keep for comparison pending strong
 
 The nationwide 2023+ Hyundai-certified AWD Calligraphy search allowed listings through 70,000 miles at up to $35,000. Retain the usual purchase limit below 60,000 miles. No other exceptions.
 
+- Location failed. Tony Hyundai in Waipahu, Hawaii is outside the 48 contiguous states.
 - Black interior met (Black) · AWD met · mileage met.
 - CarPlay met · HUD met · remote start met. Equipment based on published claims.
 - Clean title met · personal use met on available reports. Verify with original documents.
@@ -20,7 +21,7 @@ The nationwide 2023+ Hyundai-certified AWD Calligraphy search allowed listings t
 
 2026-12-19 certified listing comparisons include [2024 Waipahu HI $29,889 at 61,400 mi](https://www.cars.com/vehicledetail/6e9c5259-d754-4068-8818-0846cc41ec1f/) and [2024 Bartlett IL $33,223 at 50,073 mi](https://www.cars.com/vehicledetail/c8cbcd22-51d3-4978-8ac9-fa7d9e835095/). These are asking prices with varying fees. Sale prices are unknown. Only $479 above the damaged local alternative with 11,944 fewer miles. Freight may erase the advantage over Bartlett.
 
-**Good** against an estimated $30,750–$33,000. Conditional on all checks. Opening $28,250, settlement $29,500, walk away above $30,368, including mandatory dealer charges before government costs. Reject extras above the cap.
+**Good** against an estimated $30,750–$33,000. Historical estimates only. Opening $28,250, settlement $29,500, walk away above $30,368, including mandatory dealer charges before government costs. Reject extras above the cap.
 
 Estimated out the door at ask is $30,368 + $0 in dealer fees + $1,822 tax (6% of ask) ≈ $32,190. With $25,000 down at 5% APR for 60 months, **$136/month**, below both $250 and $500 scenarios. Incomplete pending transport, title, registration and undisclosed charges. No additional incentives assumed.
 
@@ -38,12 +39,13 @@ Estimated out the door at ask is $30,368 + $0 in dealer fees + $1,822 tax (6% of
 | Cost of ownership | 5/10 | Payment below $250 balanced by V6 fuel and wear costs. |
 | Dealer and logistics | 1.25/5 | Out-of-state cost or delivery risk. |
 
-[Google Maps from Louisville, KY](https://www.google.com/maps/dir/Louisville,+KY/Tony+Hyundai+Waipahu+HI/) to Tony Hyundai Waipahu HI, 2026-12-19. No overland drive to Oahu. Require a shipping quote. Base 64 + 0 proximity = 64, rounded to 64.
+[Google Maps from Louisville, KY](https://www.google.com/maps/dir/Louisville,+KY/Tony+Hyundai+Waipahu+HI/) to Tony Hyundai Waipahu HI, 2026-12-19. No overland drive to Oahu. Base 64 + 0 proximity = 64, rounded to 64.
 
-## Outstanding checks
+## Checks if relisted in the contiguous states
 
 Direct marketplace access was intermittent. Photos, factory equipment and history were not fully verified together. Before any deposit confirm stock, sticker, cabin, HUD, CarPlay operation, remote start, cameras and mirror. Obtain an itemized cash quote, certification and in-service records, title and lien release, full ownership, auction, odometer and oil service chronology and [recall closure](https://www.nhtsa.gov/recalls?vin=KM8R7DGEXRU663931). Require independent inspection for collision or flood repairs, corrosion, oil consumption, suspension, tires and brakes.
 
 ## Changes
 
 - 2026-12-19 · Added to rankings at 64* · Pass · Verify price, stock photos and ocean freight.
+- 2026-12-19 · Moved to the archive under the contiguous 48 states requirement. Retained 64*.

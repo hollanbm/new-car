@@ -6,6 +6,7 @@ Scores compare vehicles on a 100-point scale. A confirmed failure of any require
 
 The search targets $50,000 or less with a $60,000 ceiling. Used EVs under $38,000 are preferred. Higher-priced EVs remain eligible up to the general ceiling unless a search specifies a tighter limit.
 
+- Vehicle physically located in one of the 48 contiguous U.S. states, regardless of delivery options
 - Black interior with any seat material, all-wheel drive, a head-up display and remote start
 - Apple CarPlay at every model year, wired or native wireless
 - Clean title, personal use and fewer than 60,000 miles
