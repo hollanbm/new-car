@@ -1,6 +1,6 @@
 [tools]
-playwright = "latest"
-uv = "latest"
+playwright = "1.66.1"
+uv = "0.14.0"
 
 [tasks.docs]
 description = "Preview the inventory at http://localhost:8000"
