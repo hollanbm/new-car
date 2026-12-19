@@ -1,14 +1,16 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA2TU050275
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-16 · **Negotiate · 79*/100**
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-18 · **Negotiate · 79*/100**
 
 Verify Hyundai CPO and seek prior lower price. No deposit until the checks below clear. Nationwide search, $50,000 target and $60,000 purchase ceiling. No exceptions.
 
 ## Evidence and requirements
 
+December 18 refresh. Dealer and marketplace still agree. [Anderson’s certified 15,604-mile comparison](https://www.andersontoyota.com/auto/used-2026-hyundai-palisade-hybrid-calligraphy-awd/127561962/) asks $52,412 including fees. The $986 premium buys 11,138 fewer miles if certification holds.
+
 [TrueCar](https://www.truecar.com/used-cars-for-sale/listing/KM8RMESA2TU050275/2026-hyundai-palisade/) · [Dean Team](https://www.deanteamhyundai.com/viewdetails/used/km8rmesa2tu050275/2026-hyundai-palisade-hybrid-sport-utility) · 4,466 mi
 
-Ballwin, MO · stock 100775A. [Dealer inventory](https://www.deanteamhyundai.com/used-hyundai-palisade-hybrid-for-sale-ballwin-mo), TrueCar detail and [Cars.com](https://www.cars.com/vehicledetail/41fce37d-f504-443f-a175-88760c063a30/) agree at $53,398 including $599 documentation. An [indexed TrueCar offer](https://www.truecar.com/used-cars-for-sale/listings/hyundai/palisade/year-2026/location-arnold-mo/?certifiedPreOwned%5B%5D=true) showed $51,827 including fees. Ask the dealer to beat that figure. Direct dealer browser access and subsequent TrueCar access were blocked, but the dealer index and live marketplace details matched.
+Ballwin, MO · stock 100775A. [Dealer inventory](https://www.deanteamhyundai.com/used-hyundai-palisade-hybrid-for-sale-ballwin-mo), TrueCar detail and [Cars.com](https://www.cars.com/vehicledetail/41fce37d-f504-443f-a175-88760c063a30/) agree at $53,398 including $599 documentation. An [indexed TrueCar offer](https://www.truecar.com/used-cars-for-sale/listings/hyundai/palisade/year-2026/location-arnold-mo/?certifiedPreOwned%5B%5D=true) showed $51,827 including fees. Ask the dealer to beat that figure. The dealer page loaded on December 18 and agreed with Cars.com. Linked CARFAX was unreadable. Verify residency terms.
 
 Clean title and personal use met per Cars.com AutoCheck, no reported damage or open recalls. Dealer advertises CARFAX one-owner status. The AutoCheck link led to its homepage. [Advertising history](https://vehileaks.com/vehicle/2026-Hyundai-Palisade-Calligraphy-KM8RMESA2TU050275) shows 4,240 to 4,363 mi in June, still 4,363 in September. Long storage warrants battery, rotor and tire flat-spot checks. This is listing history, not a service log.
 
@@ -42,7 +44,7 @@ Before proceeding, obtain an itemized cash quote, title and lien release, regist
 | Cost of ownership | 7.5/10 | Fuel savings help despite financing above $500. |
 | Dealer and logistics | 3.75/5 | Cars.com 4.9 from 3,102 reviews and transparent fee. Shipping unknown. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Ballwin, MO](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Dean%20Team%20Hyundai%20Ballwin%20MO) takes 4 hr 10 min to 5 hr. Base 76.25 + 3 proximity = 79.25 → 79.
+**Proximity from Louisville, KY · 2026-12-18.** The typical [Google Maps drive to Ballwin, MO](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Dean%20Team%20Hyundai%20Ballwin%20MO) takes 4 hr 10 min to 4 hr 50 min. Base 76.25 + 3 proximity = 79.25 → 79.
 
 ## Changes
 

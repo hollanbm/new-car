@@ -1,12 +1,14 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA0TU030008
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **58\* / 100 · Pass** · No exceptions.
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-18 · **58\* / 100 · Pass** · No exceptions.
 
 **Resolve CARFAX damage and verify repairs.** The $50,745 dealer total exceeds the walk-away price by $2,245.
 
 ## Evidence and requirements
 
-[Albany dealer](https://www.hyundaiofalbany.com/inventory/certified-used-2026-hyundai-palisade-hybrid-calligraphy-awd-4d-sport-utility-km8rmesa0tu030008/) and [Cars.com](https://www.cars.com/vehicledetail/11ffd520-158b-4519-8a17-14b6983d27d4/) match VIN and stock HU0589. All nine requirements provisionally met. Cars.com’s AutoCheck summary supports clean title and personal use with no reported damage or open recalls. Mileage is under 60,000. Equipment evidence follows.
+December 18 refresh. Dealer and Cars.com still advertise the vehicle. CARFAX still reports minor damage. [Anderson’s certified 15,604-mile comparison](https://www.andersontoyota.com/auto/used-2026-hyundai-palisade-hybrid-calligraphy-awd/127561962/) asks $52,412 including fees. The $1,667 saving is thin for higher mileage and damage.
+
+[Albany dealer](https://www.hyundaiofalbany.com/inventory/certified-used-2026-hyundai-palisade-hybrid-calligraphy-awd-4d-sport-utility-km8rmesa0tu030008/) and [Cars.com](https://www.cars.com/vehicledetail/11ffd520-158b-4519-8a17-14b6983d27d4/) match VIN and stock HU0589. All eight requirements provisionally met. Cars.com’s AutoCheck summary supports clean title and personal use with no reported damage or open recalls. Mileage is under 60,000. Equipment evidence follows.
 
 The dealer’s white exterior photo agrees with the listing. Black leather, HUD, AWD and remote start are listed. No VIN sticker found. Wireless CarPlay is supported by trim specifications.
 
@@ -34,7 +36,7 @@ $50,495 vehicle + $250 fee + $3,030 estimated tax at 6% of vehicle price ≈ $53
 | Cost of ownership | 5/10 | Fuel savings offset by resale exposure and tire costs. |
 | Dealer and logistics | 2.5/5 | Clear dealer arithmetic, shipping and recent reputation unverified. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Albany, OR](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Hyundai%20of%20Albany%20Albany%20OR) takes 34 to 40 hr. Base 57.5 + 0 proximity = 57.5 → 58.
+**Proximity from Louisville, KY · 2026-12-18.** The typical [Google Maps drive to Albany, OR](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Hyundai%20of%20Albany%20Albany%20OR) takes 34 to 39 hr. Base 57.5 + 0 proximity = 57.5 → 58.
 
 ## Ownership and outstanding checks
 

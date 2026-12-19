@@ -1,18 +1,20 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA0TU045706
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **60\* / 100 · Pass** · No exceptions.
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-18 · **60\* / 100 · Pass** · No exceptions.
 
 **Confirm fee and reconcile mileage.** The $52,553 dealer total exceeds the walk-away price by $2,553.
 
 ## Evidence and requirements
 
-[Alexandria dealer](https://www.alexandriahyundai.com/auto/used-2026-hyundai-palisade-hybrid-calligraphy/127064905/) and [Cars.com](https://www.cars.com/vehicledetail/198bc374-a1cb-414e-bdf6-12d409182088/) match VIN and stock 270176AA. All nine requirements provisionally met. Cars.com’s AutoCheck summary supports clean title and personal use with no reported damage or open recalls. Mileage is under 60,000. Equipment evidence follows.
+December 18 refresh. Dealer shows the vehicle on site. [Anderson’s certified 15,604-mile comparison](https://www.andersontoyota.com/auto/used-2026-hyundai-palisade-hybrid-calligraphy-awd/127561962/) asks $52,412 including fees. This vehicle costs $141 more despite higher mileage.
+
+[Alexandria dealer](https://www.alexandriahyundai.com/auto/used-2026-hyundai-palisade-hybrid-calligraphy/127064905/) and [Cars.com](https://www.cars.com/vehicledetail/198bc374-a1cb-414e-bdf6-12d409182088/) match VIN and stock 270176AA. All eight requirements provisionally met. Cars.com’s AutoCheck summary supports clean title and personal use with no reported damage or open recalls. Mileage is under 60,000. Equipment evidence follows.
 
 The [Hyundai CPO sticker](https://www.alexandriahyundai.com/resrc/hyundaiwindowsticker/getByVIN/?vin=KM8RMESA0TU045706) confirms Abyss Black over black Nappa, HTRAC AWD, HUD, wireless CarPlay, digital mirror, surround cameras, Bose and two ventilated rows. Cars.com lists remote start and 18,799 miles. Use the higher sticker reading, 62 miles more. The photo appears illustrative. Verify current mileage and VIN.
 
 The [CARFAX link](https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=DPR_0&vin=KM8RMESA0TU045706) returned no readable report and full AutoCheck was paywalled. Owner count, service intervals, annual use and auction history remain unverified.
 
-Dealer lists $51,555 after offers plus $998 documentation. Cars.com appears to add that fee twice to reach $53,551. Count it once. Confirm unconditional pricing and ask about the earlier [$50,995 Capital One figure](https://www.capitalone.com/cars/vehicle-details/2026/Hyundai/Palisade%2BHybrid/Calligraphy/KM8RMESA0TU045706).
+Dealer shows $51,555 plus $998 documentation and a $52,553 total after offers including that fee. Dealer mileage matches Cars.com. Cars.com appears to add that fee twice to reach $53,551. Count it once. Confirm unconditional pricing and ask about the earlier [$50,995 Capital One figure](https://www.capitalone.com/cars/vehicle-details/2026/Hyundai/Palisade%2BHybrid/Calligraphy/KM8RMESA0TU045706).
 
 ## Price decision
 
@@ -34,7 +36,7 @@ $51,555 vehicle + $998 fee + $3,093 estimated tax at 6% of vehicle price ≈ $55
 | Cost of ownership | 7.5/10 | Efficient and below 20,000 miles, some tire wear likely. |
 | Dealer and logistics | 2.5/5 | [759 reviews](https://www.cars.com/dealers/88842/alexandria-hyundai/#Reviews), conflicting fees and unknown freight. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Alexandria, VA](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Alexandria%20Hyundai%20Alexandria%20VA) takes 9 hr 10 min to 10 hr 30 min. Base 60 + 0 proximity = 60 points.
+**Proximity from Louisville, KY · 2026-12-18.** The typical [Google Maps drive to Alexandria, VA](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=Alexandria%20Hyundai%20Alexandria%20VA) takes 8 hr 50 min to 10 hr 10 min. Base 60 + 0 proximity = 60 points.
 
 ## Ownership and outstanding checks
 

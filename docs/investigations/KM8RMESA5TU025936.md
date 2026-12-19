@@ -1,10 +1,12 @@
 # 2026 Palisade Hybrid Calligraphy AWD · KM8RMESA5TU025936
 
-[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-17 · **63\* / 100 · Pass** · No exceptions.
+[Palisade inventory](../models/Palisade.md) · Last checked 2026-12-18 · **63\* / 100 · Pass** · No exceptions.
 
 The factory equipment is an excellent match. Resolve the lien, availability, maintenance gap and safety recall before reconsidering.
 
 ## Evidence and requirements
+
+December 18 refresh. Both O’Brien listings still agree on price and mileage. Full CARFAX remained unavailable. [Anderson’s certified 15,604-mile comparison](https://www.andersontoyota.com/auto/used-2026-hyundai-palisade-hybrid-calligraphy-awd/127561962/) asks $52,412 including fees. The $5,300 saving reflects higher mileage and lack of proven certification.
 
 - On December 17 the [O’Brien Hyundai cross-listing](https://www.obrienteamhyundai.com/inventory/used-2026-hyundai-palisade-hybrid-calligraphy-awd-4d-sport-utility-km8rmesa5tu025936/) corroborated the Kia price and stock. Cars.com’s AutoCheck summary also flagged an open recall. The repeat CARFAX and sticker retrieval was blocked. The earlier same-day findings below remain the basis for the service and equipment details.
 
@@ -32,7 +34,7 @@ Fair at $46,000–$47,500 assuming cleared records, with no certification premiu
 | Cost of ownership | 7.5/10 | Fuel savings and recent tires help offset depreciation. |
 | Dealer and logistics | 2.5/5 | [575 reviews](https://www.cars.com/dealers/5373372/obrien-kia-of-bloomington/#Reviews) and published fees, uncertain discount and delivery. |
 
-**Proximity from Louisville, KY · 2026-12-17.** The typical [Google Maps drive to Bloomington, IL](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=O%27Brien%20Kia%20Bloomington%20IL) takes 4 hr 10 min to 4 hr 50 min. Base 60 + 3 proximity = 63 points.
+**Proximity from Louisville, KY · 2026-12-18.** The typical [Google Maps drive to Bloomington, IL](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Louisville%2C+KY&destination=O%27Brien%20Kia%20Bloomington%20IL) takes 4 hr 10 min to 4 hr 50 min. Base 60 + 3 proximity = 63 points.
 
 ## Comparable asks and ownership
 
