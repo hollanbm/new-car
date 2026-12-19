@@ -6,7 +6,7 @@ Archived for Over 60k, verify recall closure. No offer recommended.
 
 ## Requirements and evidence
 
-[Cars.com](https://www.cars.com/vehicledetail/3f9d241b-3897-4790-bea5-f33b88d28722/) advertised green, 60,198 mi, $31,737 at Green Family Hyundai. [Green Family Hyundai listing](https://www.greenfamilyhyundai.com/inventory/certified-used-2024-hyundai-palisade-calligraphy-awd-4d-sport-utility-km8r7dgexru736568/). H22054A in Robust Emerald is 198 miles over the usual limit. [CarEdge](https://caredge.com/shop-cars/used/KM8R7DGEXRU736568) previously showed 59,267 miles and $35,617. The dealer showed $33,990 plus $378 documentation. Reconcile the lower current figure and get recall completion records before relying on certification. Provisionally add the $378 once to the new ask.
+[Cars.com](https://www.cars.com/vehicledetail/3f9d241b-3897-4790-bea5-f33b88d28722/) advertised green, 60,198 mi, $31,737 at Green Family Hyundai. [Green Family Hyundai listing](https://www.greenfamilyhyundai.com/inventory/certified-used-2024-hyundai-palisade-calligraphy-awd-4d-sport-utility-km8r7dgexru736568/). H22054A in Robust Emerald is 198 miles over the usual limit. [CarEdge](https://caredge.com/shop-cars/used/KM8R7DGEXRU736568) previously showed 59,267 miles and $35,617. The [dealer’s certified inventory](https://www.greenfamilyhyundai.com/llm/inventory/) lists this VIN at 60,198 miles and $32,115. That matches the Cars.com ask plus the $378 documentation charge. Count it once and verify the breakdown on a buyer’s order. Obtain recall completion records before relying on certification.
 
 [Additional vehicle evidence](https://www.cars.com/shopping/hyundai/east_moline-il/). AutoCheck reports a clean title, one personal owner and no damage but flags an open recall. The search photos show exterior views. Confirm cabin and VIN together in fresh photos.
 
@@ -47,3 +47,4 @@ Direct marketplace access was intermittent. Photos, factory equipment and histor
 ## Changes
 
 - 2026-12-19 · Added to archive at 56* · Pass · Over 60k, verify recall closure.
+- 2026-12-19 · Dealer total including documentation fell from $34,368 to $32,115. The existing estimate already used the lower total. Payment, score and mileage exclusion remain unchanged.
